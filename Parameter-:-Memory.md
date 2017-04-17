@@ -1,8 +1,8 @@
 สารบัญ
 =================
 
-  * [member](#member)
-  * [system](#system)
+  * [member](#member) : ข้อมูลผู้ใช้งานในระบบ
+  * [system](#system) : ข้อมูลระบบต่างๆ ที่เรียกใช้งาน API
 
 
 **member**
