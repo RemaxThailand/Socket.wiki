@@ -37,4 +37,4 @@ _ตัวอย่างข้อมูล_
 
 File ที่เกี่ยวข้อง
 ---
-* [objects/initial.js](../../blob/master/objects/barcode.js#L4)
+* [objects/initial.js](../../blob/master/objects/initial.js#L23)
