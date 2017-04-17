@@ -16,7 +16,7 @@ _ตัวอย่างข้อมูล_
 <pre>
  id:
    { '141100062':
-      { 
+      {
         id: 'm1',
         firstname: 'ชื่อจริง',
         lastname: 'นามสกุล',
@@ -30,7 +30,9 @@ _ตัวอย่างข้อมูล_
         loginDate: '2017-04-17 10:23:18',
         updateDate: '2017-04-07 15:32:32',
         registerDate: '2010-01-05 03:36:57',
-        allowMultipleLogin: false },
+        allowMultipleLogin: false,
+        ...
+      }
      ...
    }
 </pre>
