@@ -42,7 +42,7 @@ socket.emit('api', {
 ```
 
 ### ค่าที่ส่งกลับ
-* [**api-system-translate**](#basicinfo)
+* [**api-system-translate**](#translate)
 
 | ตัวแปร | ค่า |
 | ------------- |-------------|
@@ -63,6 +63,43 @@ socket.emit('api', {
 **i18nData**
 ======
 ข้อมูลภาษาต่างๆ ที่ใช้ในระบบ
+
+### ค่าที่ส่งกลับ
+* [**api-system-i18nData**](#i18ndata)
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **success** | true, false |
+| **result** | &darr;&darr;&darr; |
+<pre>
+{
+  en:{
+    Success:'Success',
+    Username:'Username',
+    Yes:'Yes',
+  },
+  ja:{
+    Success:'成功',
+    Username:'ユーザー名',
+    Yes:'はい',
+  },
+  lo:{
+    Success:'​ສໍາ​ເລັດ',
+    Username:'ຊື່ຜູ້ໃຊ້',
+    Yes:'ແມ່ນ',
+  },
+  th:{
+    Success:'สำเร็จ',
+    Username:'ชื่อผู้ใช้',
+    Yes:'ใช่',
+  },
+  'zh-CN':{
+    Success:'成功',
+    Username:'用户名',
+    Yes:'是'
+  }
+}
+</pre>
 
 ***
 
