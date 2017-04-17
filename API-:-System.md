@@ -176,6 +176,7 @@ socket.emit('api', {
 	, token: 'ABC123'
 	, key: 'Username'
 });
+````
 
 ***
 
