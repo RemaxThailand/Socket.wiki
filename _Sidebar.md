@@ -6,4 +6,4 @@ Socket API
     * [Memory](./MemoryParameter)
     * [Node.js](./NodeJsParameter)
   * [API](#usage)
-    * [Member](./Member)
+    * [Member](./APIMember)
