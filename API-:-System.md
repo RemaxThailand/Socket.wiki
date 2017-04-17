@@ -64,6 +64,21 @@ socket.emit('api', {
 ======
 ข้อมูลภาษาต่างๆ ที่ใช้ในระบบ
 
+| Required Field | รายละเอียด |
+| ------------- |-------------|
+| [**token**](./API-%3A-Member/#user-content-token) | [Token](./API-%3A-Member/#user-content-token) ที่ได้จากการ [Login](./API-%3A-Member/#login) |
+| **system** | ชื่อระบบที่จะใช้งาน |
+
+_ตัวอย่าง_
+```javascript
+socket.emit('api', {
+	module: 'system'
+	, action: 'i18nData'
+	, token: 'ABC123'
+	, system: 'socket'
+});
+```
+
 ### ค่าที่ส่งกลับ
 * [**api-system-i18nData**](#i18ndata)
 
