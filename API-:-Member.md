@@ -132,8 +132,20 @@ socket.emit('api', {
 | ตัวแปร | ค่า |
 | ------------- |-------------|
 | **success** | true, false |
-| **result** | ```[{"role":"dealer","text":"ดีลเลอร์"},{"role":"member","text":"สมาชิกทั่วไป"}]``` |
 | **memberType** | สิทธิ์การใช้งานที่ใช้งานอยู่ ณ ปัจจุบัน |
+| **result** | &darr;&darr;&darr; |
+<pre>
+[
+  {
+    "role":"dealer",
+    "text":"ดีลเลอร์"
+  },
+  {
+    "role":"member",
+    "text":"สมาชิกทั่วไป"
+  }
+]
+</pre>
 
 * [**reload-member-role**](#role)
      > สั่งให้ผู้ใช้ที่ใช้ Username เดียวกัน ทำการโหลดข้อมูลสิทธิ์การใช้งานต่างๆ ในระบบใหม่
@@ -177,8 +189,20 @@ socket.emit('api', {
 | ตัวแปร | ค่า |
 | ------------- |-------------|
 | **success** | true, false |
-| **result** | ```[{"role":"dealer","text":"ดีลเลอร์"},{"role":"member","text":"สมาชิกทั่วไป"}]``` |
 | **memberType** | สิทธิ์การใช้งานที่ใช้งานอยู่ ณ ปัจจุบัน |
+| **result** | &darr;&darr;&darr; |
+<pre>
+[
+  {
+    "role":"dealer",
+    "text":"ดีลเลอร์"
+  },
+  {
+    "role":"member",
+    "text":"สมาชิกทั่วไป"
+  }
+]
+</pre>
 
 * [**reload-member-role**](#role)
      > สั่งให้ผู้ใช้ที่ใช้ Username เดียวกัน ทำการโหลดข้อมูลสิทธิ์การใช้งานต่างๆ ในระบบใหม่
