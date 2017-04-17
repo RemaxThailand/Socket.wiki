@@ -3,6 +3,12 @@ Action
 
   * [**translate**](#translate)
     > แปลภาษา (Google Translate)
+  * [**i18nData**](#i18ndata)
+    > i18nData
+  * [**i18nMessage**](#i18nmessage)
+    > i18nMessage
+  * [**i18nUpdate**](#i18nupdate)
+    > i18nUpdate
   * [**mainMenu**](#mainmenu)
     > mainMenu
   * [**screenGroup**](#screengroup)
@@ -17,12 +23,6 @@ Action
     > screenUpdate
   * [**screenDelete**](#screendelete)
     > screenDelete
-  * [**i18nData**](#i18ndata)
-    > i18nData
-  * [**i18nMessage**](#i18nmessage)
-    > i18nMessage
-  * [**i18nUpdate**](#i18nupdate)
-    > i18nUpdate
   * [**reload**](#reload)
     > reload
 
@@ -69,5 +69,71 @@ socket.emit('api', {
   ja: 'こんにちは'
 }
 </pre>
+
+***
+
+**i18nData**
+======
+i18nData
+
+***
+
+**i18nMessage**
+======
+i18nMessage
+
+***
+
+**i18nUpdate**
+======
+i18nUpdate
+
+***
+
+**mainMenu**
+======
+mainMenu
+
+***
+
+**screenGroup**
+======
+screengroup
+
+***
+
+**screenGroupUpdate**
+======
+screenGroupUpdate
+
+***
+
+**screenGroupDelete**
+======
+screenGroupDelete
+
+***
+
+**screen**
+======
+screen
+
+***
+
+**screenUpdate**
+======
+screenUpdate
+
+***
+
+**screenDelete**
+======
+screenDelete
+
+***
+
+**reload**
+======
+reload
 
 ***
