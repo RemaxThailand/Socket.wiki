@@ -51,6 +51,13 @@ socket.emit('api', {
 | **success** | true, false |
 | <a href="#" id="token"><b>token</b></a> | ค่า token ที่เข้ารหัสแล้ว |
 
+_ตัวอย่างการรับค่าที่ส่งกลับ_
+<pre>
+socket.on('api-member-login', function(data){
+	alert('Login Success');
+});
+</pre>
+
 
 * [**alert-login**](#login)
      > แจ้งเตือนไปยังผู้ใช้งานที่ใช้ Username นี้ ในการเข้าสู่ระบบทุกๆ คน ว่ามีคนเข้าสู่ระบบซ้ำ โดยผู้ใช้งานอยู่สามารถอนุญาตให้ผู้ใช้งานที่ Login คนล่าสุด [ใช้งานต่อได้](#multipleloginallow) หรือ [ห้ามไม่ให้ใช้งาน](#multipleloginnotallow)ก็ได้
@@ -109,4 +116,10 @@ socket.emit('api', {
 * [**logout**](#multipleLoginNotAllow)
      > แจ้งเพื่อให้ User ที่ Login ล่าสุด ให้ทำการ Logout ออกจากระบบ
 
+_ตัวอย่างการรับค่าที่ส่งกลับ_
+<pre>
+socket.on('logout', function(data){
+	logoutNow();
+});
+</pre>
 ***
