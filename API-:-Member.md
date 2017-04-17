@@ -155,7 +155,13 @@ socket.on('logout', function(data){
 **roleChange**
 =======
 เปลี่ยนสิทธิ์การใช้งานในระบบ
-**Required Field** : [token](#user-content-token)
+
+| Required Field | รายละเอียด |
+| ------------- |-------------|
+| [**token**](#user-content-token) | [Token](#user-content-token) ที่ได้จากการ [Login](#login) |
+| **role** | ชื่อสิทธิ์ที่จะเปลี่ยนไปใช้งาน |
+
+***
 
 **screen**
 ========
