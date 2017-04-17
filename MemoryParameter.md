@@ -1,9 +1,34 @@
 สารบัญ
 =================
 
+  * [member](#member)
   * [system](#system)
 
-system
+
+**member**
+======
+id
+----
+username
+----
+ข้อมูล Username ของผู้ใช้งานในระบบ (ใช้ในขั้นตอนการ Login)
+
+_ตัวอย่างข้อมูล_
+
+<pre>
+user1: { password: '1234', id: 'm1' },
+user2: { password: '5678', id: 'm2' }
+</pre>
+
+
+File ที่เกี่ยวข้อง
+---
+* [objects/initial.js](../blob/master/objects/initial.js) (exports.loadMember)
+
+***
+
+
+**system**
 ======
 ข้อมูลหลัก
 ----
@@ -39,3 +64,5 @@ _ตัวอย่างข้อมูล_
 File ที่เกี่ยวข้อง
 ---
 * [objects/initial.js](../blob/master/objects/initial.js) (exports.loadSystem)
+
+***
