@@ -1,17 +1,17 @@
 Action
 =================
 
-  * [login](#login)
+  * [**login**](#login)
     > ตรวจสอบชื่อผู้ใช้งานและรหัสผ่าน เพื่อเข้าสู่ระบบ
-  * [role](#role)
+  * [**role**](#role)
     > ข้อมูลระบบต่างๆ ที่เรียกใช้งาน APIบ
-  * [roleChange](#roleChange)
+  * [**roleChange**](#roleChange)
     > ข้อมูลระบบต่างๆ ที่เรียกใช้งาน APIบ
-  * [screen](#screen)
+  * [**screen**](#screen)
     > ข้อมูลระบบต่างๆ ที่เรียกใช้งาน APIบ
-  * [multipleLoginAllow](#multipleloginallow)
+  * [**multipleLoginAllow**](#multipleloginallow)
     > อนุญาตให้มีการใช้งานในระบบต่อไปได้ หากมีการ Login โดยใช้ Username เดียวกัน
-  * [multipleLoginNotAllow](#multipleloginnotallow)
+  * [**multipleLoginNotAllow**](#multipleloginnotallow)
     > ไม่อนุญาตให้มีการใช้งานในระบบต่อ หากมีการ Login โดยใช้ Username เดียวกัน
 
 ***
@@ -60,21 +60,21 @@ socket.emit('api', {
 
 **role**
 ======
-**Required Field** : [token](#token)
+**Required Field** : [token](#user-content-token)
 
 **roleChange**
 =======
-**Required Field** : [token](#token)
+**Required Field** : [token](#user-content-token)
 
 **screen**
 ========
-**Required Field** : [token](#token)
+**Required Field** : [token](#user-content-token)
 
 **multipleLoginAllow**
 ======
 อนุญาตให้มีการใช้งานในระบบต่อไปได้ หากมีการ Login โดยใช้ Username เดียวกัน
 
-**Required Field** : [token](#token)
+**Required Field** : [token](#user-content-token)
 
 
 ***
