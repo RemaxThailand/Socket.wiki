@@ -8,3 +8,5 @@ Socket API
   * [API](#usage)
     * [Member](./API-:-Member)
     * [System](./API-:-System)
+      * [translate](./API-:-System#translate)
+
