@@ -5,8 +5,9 @@ Action
   * [role](#role) : ข้อมูลระบบต่างๆ ที่เรียกใช้งาน APIบ
   * [roleChange](#roleChange) : ข้อมูลระบบต่างๆ ที่เรียกใช้งาน APIบ
   * [screen](#screen) : ข้อมูลระบบต่างๆ ที่เรียกใช้งาน APIบ
-  * [multipleLoginNotAllow](#multipleLoginNotAllow) : ข้อมูลระบบต่างๆ ที่เรียกใช้งาน APIบ
-  * [multipleLoginAllow](#multipleLoginAllow) : ข้อมูลระบบต่างๆ ที่เรียกใช้งาน APIบ
+  * [multipleLoginAllow](#multipleLoginAllow) : อนุญาตให้มีการใช้งานในระบบต่อไปได้ หากมีการ Login โดยใช้ Username เดียวกัน
+  * [multipleLoginNotAllow](#multipleLoginNotAllow) : ไม่อนุญาตให้มีการใช้งานในระบบต่อ หากมีการ Login โดยใช้ Username เดียวกัน
+
 
 
 **login**
@@ -56,10 +57,25 @@ socket.emit('api', {
 =======
 
 **screen**
-=======
-
-**multipleLoginNotAllow**
-======
+========
 
 **multipleLoginAllow**
 ======
+อนุญาตให้มีการใช้งานในระบบต่อไปได้ หากมีการ Login โดยใช้ Username เดียวกัน
+
+**Required Field** : token
+
+
+***
+
+
+**multipleLoginNotAllow**
+======
+ไม่อนุญาตให้มีการใช้งานในระบบต่อ หากมีการ Login โดยใช้ Username เดียวกัน
+
+**Required Field** : token
+
+### ค่าที่ส่งกลับ
+* [**logout**](#multipleLoginNotAllow)
+
+***
