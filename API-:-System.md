@@ -2,8 +2,8 @@ Action
 =================
 
   * [**translate**](#translate) : แปลภาษา (Google Translate)
-  * [**i18nData**](#i18ndata) : ข้อมูลภาษาต่างๆ ที่ใช้ในระบบ
-  * [**i18nMessage**](#i18nmessage) : i18nMessage
+  * [**i18nData**](#i18ndata) : ข้อมูลภาษาที่ใช้ในระบบทั้งหมด
+  * [**i18nMessage**](#i18nmessage) : แปลข้อความในภาษาที่ใช้ในระบบ
   * [**i18nUpdate**](#i18nupdate) : i18nUpdate
   * [**mainMenu**](#mainmenu) : mainMenu
   * [**screenGroup**](#screengroup) : screengroup
@@ -62,7 +62,7 @@ socket.emit('api', {
 
 **i18nData**
 ======
-ข้อมูลภาษาต่างๆ ที่ใช้ในระบบ
+ข้อมูลภาษาที่ใช้ในระบบทั้งหมด
 
 | Required Field | รายละเอียด |
 | ------------- |-------------|
@@ -120,7 +120,40 @@ socket.emit('api', {
 
 **i18nMessage**
 ======
-i18nMessage
+แปลข้อความในภาษาที่ใช้ในระบบ 
+
+| Required Field | รายละเอียด |
+| ------------- |-------------|
+| [**token**](./API-%3A-Member/#user-content-token) | [Token](./API-%3A-Member/#user-content-token) ที่ได้จากการ [Login](./API-%3A-Member/#login) |
+| **key** | ข้อความที่จะแปล |
+
+_ตัวอย่าง_
+```javascript
+socket.emit('api', {
+	module: 'system'
+	, action: 'i18nMessage'
+	, token: 'ABC123'
+	, key: 'Username'
+});
+
+```
+
+### ค่าที่ส่งกลับ
+* [**api-system-i18nMessage**](#i18nMessage)
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **success** | true, false |
+| **result** | &darr;&darr;&darr; |
+<pre>
+{
+  en:'Username',
+  th:'ชื่อผู้ใช้',
+  lo:'ຊື່ຜູ້ໃຊ້',
+  ja:'ユーザー名',
+  'zh-CN':'用户名'
+}
+</pre>
 
 ***
 
