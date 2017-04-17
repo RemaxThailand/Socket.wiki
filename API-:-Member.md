@@ -188,7 +188,78 @@ socket.emit('api', {
 **screen**
 ========
 ข้อมูลหน้าจอระบบที่ผู้ใช้งานมีสิทธิ์ใช้งานได้
-**Required Field** : [token](#user-content-token)
+
+| Required Field | รายละเอียด |
+| ------------- |-------------|
+| [**token**](#user-content-token) | [Token](#user-content-token) ที่ได้จากการ [Login](#login) |
+| **role** | สิทธิ์การใช้งานที่ใช้งานอยู่ ณ ปัจจุบัน |
+
+_ตัวอย่าง_
+<pre>
+socket.emit('api', {
+	module: 'member'
+	, action: 'screen'
+	, token: 'ABC123'
+	, role: 'member'
+});
+</pre>
+
+### ค่าที่ส่งกลับ
+* [**api-member-screen**](#screen)
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **success** | true, false |
+| **result** | &darr;&darr;&darr; |
+<pre>{
+  "main-navigation":{
+    "name":"เมนูหลัก",
+    "list":[
+      {
+        "screen":"dashboard",
+        "link":"/dashboard",
+        "parent":"",
+        "icon":"dashboard",
+        "name":"ภาพรวมระบบ"
+      },
+      {
+        "screen":"member-profile",
+        "link":"/member/profile",
+        "parent":"",
+        "icon":"user-circle",
+        "name":"ข้อมูลส่วนตัว"
+      },
+      {
+        "screen":"product",
+        "link":"/product",
+        "parent":"",
+        "icon":"cubes",
+        "name":"สินค้า"
+      }
+    ]
+  },
+  "system-management":{
+    "name":"จัดการระบบ",
+    "list":[
+      {
+        "screen":"system-management",
+        "link":"/system/management",
+        "parent":"",
+        "icon":"gear",
+        "name":"จัดการระบบ"
+      },
+      {
+        "screen":"manage-member",
+        "link":"/manage/member",
+        "parent":"system-management",
+        "icon":"circle-o",
+        "name":"ผู้ใช้งานในระบบ"
+      }
+    ]
+  }
+}</pre>
+
+***
 
 **multipleLoginAllow**
 ======
