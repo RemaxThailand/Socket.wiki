@@ -3,6 +3,28 @@ Action
 
   * [**translate**](#translate)
     > แปลภาษา (Google Translate)
+  * [**mainMenu**](#mainmenu)
+    > mainMenu
+  * [**screenGroup**](#screengroup)
+    > screengroup
+  * [**screenGroupUpdate**](#screengroupupdate)
+    > screenGroupUpdate
+  * [**screenGroupDelete**](#screengroupdelete)
+    > screenGroupDelete
+  * [**screen**](#screen)
+    > screen
+  * [**screenUpdate**](#screenupdate)
+    > screenUpdate
+  * [**screenDelete**](#screendelete)
+    > screenDelete
+  * [**i18nData**](#i18ndata)
+    > i18nData
+  * [**i18nMessage**](#i18nmessage)
+    > i18nMessage
+  * [**i18nUpdate**](#i18nupdate)
+    > i18nUpdate
+  * [**reload**](#reload)
+    > reload
 
 File ที่เกี่ยวข้อง
 ---
@@ -47,3 +69,5 @@ socket.emit('api', {
   ja: 'こんにちは'
 }
 </pre>
+
+***
