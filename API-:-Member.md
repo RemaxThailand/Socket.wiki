@@ -49,7 +49,7 @@ socket.emit('api', {
 | ตัวแปร | ค่า |
 | ------------- |-------------|
 | **success** | true, false |
-| <a href="#" id="token">token</a> | ค่า token ที่เข้ารหัสแล้ว |
+| <a href="#" id="token"><b>token</b></a> | ค่า token ที่เข้ารหัสแล้ว |
 
 
 * [**alert-login**](#login)
@@ -76,6 +76,7 @@ socket.emit('api', {
 
 **Required Field** : [token](#user-content-token)
 
+**ค่าที่ส่งกลับ** : ไม่มี
 
 ***
 
