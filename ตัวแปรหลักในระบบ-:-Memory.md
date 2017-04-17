@@ -1,9 +1,66 @@
 สารบัญ
 =================
 
-  * [system](#system)
+  * [member](#member) : ข้อมูลผู้ใช้งานในระบบ
+  * [system](#system) : ข้อมูลระบบต่างๆ ที่เรียกใช้งาน API
 
-system
+
+**member**
+======
+id
+----
+ข้อมูลหลักของผู้ใช้งานในระบบ
+
+_ตัวอย่างข้อมูล_
+
+<pre>
+ id:
+   { 'm1':
+      {
+        id: 'm1',
+        firstname: 'ชื่อจริง',
+        lastname: 'นามสกุล',
+        nickname: 'ชื่อเล่น',
+        gender: '0',
+        username: 'rmx001',
+        email: 'm1@gmail.com',
+        mobile: '0987654321',
+        memberType: 'member',
+        loginCount: 99,
+        loginDate: '2017-04-17 10:23:18',
+        updateDate: '2017-04-07 15:32:32',
+        registerDate: '2010-01-05 03:36:57',
+        allowMultipleLogin: false,
+        ...
+      }
+     ...
+   }
+</pre>
+
+username
+----
+ข้อมูล Username ของผู้ใช้งานในระบบ (ใช้ในขั้นตอนการ Login)
+
+_ตัวอย่างข้อมูล_
+
+<pre>
+username:
+   { 
+     user1: { password: '1234', id: 'm1' },
+     user2: { password: '5678', id: 'm2' },
+     ...
+   }
+</pre>
+
+
+File ที่เกี่ยวข้อง
+---
+* [objects/initial.js](../blob/master/objects/initial.js) (exports.loadMember)
+
+***
+
+
+**system**
 ======
 ข้อมูลหลัก
 ----
@@ -24,7 +81,11 @@ origin
 _ตัวอย่างข้อมูล_
 
 <pre>
-origin: { 'https://www.allowed-website.com': { id: 'a1' } }
+origin:
+   { 
+     'https://www.allowed-website.com': { id: 'a1' },
+     ...
+   }
 </pre>
 
 key
@@ -33,8 +94,17 @@ key
 
 _ตัวอย่างข้อมูล_
 
-<pre>key: { 'AABBCC': { id: 'a1' } }</pre>
+<pre>
+key:
+   { 
+     'AABBCC': { id: 'a1' },
+     ...
+   }
+</pre>
+
 
 File ที่เกี่ยวข้อง
 ---
-* [objects/initial.js](../../blob/master/objects/initial.js#L23)
+* [objects/initial.js](../blob/master/objects/initial.js) (exports.loadSystem)
+
+***
