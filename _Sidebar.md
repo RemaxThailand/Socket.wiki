@@ -1,4 +1,4 @@
-Power API
+Socket API
 =================
 
   * [ภาพรวมระบบ](#gh-md-toc)
