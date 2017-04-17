@@ -94,7 +94,13 @@ socket.emit('api', {
 | ตัวแปร | ค่า |
 | ------------- |-------------|
 | **success** | true, false |
-| **result** | ```{ name: 'Remax', memberType: 'Member' }``` |
+| **result** | &darr;&darr;&darr; |
+<pre>
+{
+  "name":"Remax",
+  "memberType":"Member"
+}
+</pre>
 
 * [**logout**](#basicinfo)
      > ถ้าเจอ Error MBR0005 ให้ทำการ Logout ออกจากระบบ
