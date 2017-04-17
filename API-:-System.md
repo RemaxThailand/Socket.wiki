@@ -4,7 +4,7 @@ Action
   * [**translate**](#translate) : แปลภาษา (Google Translate)
   * [**i18nData**](#i18ndata) : ข้อมูลภาษาที่ใช้ในระบบทั้งหมด
   * [**i18nMessage**](#i18nmessage) : แปลข้อความในภาษาที่ใช้ในระบบ
-  * [**i18nUpdate**](#i18nupdate) : i18nUpdate
+  * [**i18nUpdate**](#i18nupdate) : เพิ่มหรือแก้ไขข้อความที่แปลภาษาแล้วลงในระบบ
   * [**mainMenu**](#mainmenu) : mainMenu
   * [**screenGroup**](#screengroup) : screengroup
   * [**screenGroupUpdate**](#screengroupupdate) : screenGroupUpdate
@@ -159,7 +159,23 @@ socket.emit('api', {
 
 **i18nUpdate**
 ======
-i18nUpdate
+เพิ่มหรือแก้ไขข้อความที่แปลภาษาแล้วลงในระบบ
+
+| Required Field | รายละเอียด |
+| ------------- |-------------|
+| [**token**](./API-%3A-Member/#user-content-token) | [Token](./API-%3A-Member/#user-content-token) ที่ได้จากการ [Login](./API-%3A-Member/#login) |
+| **message** | ข้อความที่จะแปล |
+| **from** | ภาษาต้นทางที่จะแปล เช่น en |
+| **to** | ภาษาที่จะแปล  |
+
+_ตัวอย่าง_
+```javascript
+socket.emit('api', {
+	module: 'system'
+	, action: 'i18nMessage'
+	, token: 'ABC123'
+	, key: 'Username'
+});
 
 ***
 
