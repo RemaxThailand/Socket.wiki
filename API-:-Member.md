@@ -1,20 +1,13 @@
 Action
 =================
 
-  * [**login**](#login)
-    > ตรวจสอบชื่อผู้ใช้งานและรหัสผ่าน เพื่อเข้าสู่ระบบ
-  * [**basicInfo**](#basicinfo)
-    > ข้อมูลทั่วไปของผู้ใช้งาน
-  * [**role**](#role)
-    > ข้อมูลสิทธิ์การใช้งานต่างๆ ในระบบ
-  * [**roleChange**](#rolechange)
-    > เปลี่ยนสิทธิ์การใช้งานในระบบ
-  * [**screen**](#screen)
-    > ข้อมูลหน้าจอระบบที่ผู้ใช้งานมีสิทธิ์ใช้งานได้
-  * [**multipleLoginAllow**](#multipleloginallow)
-    > อนุญาตให้มีการใช้งานในระบบต่อไปได้ หากมีการ Login โดยใช้ Username เดียวกัน
-  * [**multipleLoginNotAllow**](#multipleloginnotallow)
-    > ไม่อนุญาตให้มีการใช้งานในระบบต่อ หากมีการ Login โดยใช้ Username เดียวกัน
+  * [**login**](#login) : ตรวจสอบชื่อผู้ใช้งานและรหัสผ่าน เพื่อเข้าสู่ระบบ
+  * [**basicInfo**](#basicinfo) : ข้อมูลทั่วไปของผู้ใช้งาน
+  * [**role**](#role) : ข้อมูลสิทธิ์การใช้งานต่างๆ ในระบบ
+  * [**roleChange**](#rolechange) : เปลี่ยนสิทธิ์การใช้งานในระบบ
+  * [**screen**](#screen) : ข้อมูลหน้าจอระบบที่ผู้ใช้งานมีสิทธิ์ใช้งานได้
+  * [**multipleLoginAllow**](#multipleloginallow) : อนุญาตให้มีการใช้งานในระบบต่อไปได้ หากมีการ Login โดยใช้ Username เดียวกัน
+  * [**multipleLoginNotAllow**](#multipleloginnotallow) : ไม่อนุญาตให้มีการใช้งานในระบบต่อ หากมีการ Login โดยใช้ Username เดียวกัน
 
 File ที่เกี่ยวข้อง
 ---
