@@ -14,27 +14,26 @@ id
 _ตัวอย่างข้อมูล_
 
 <pre>
- id:
-   { 'm1':
-      {
-        id: 'm1',
-        firstname: 'ชื่อจริง',
-        lastname: 'นามสกุล',
-        nickname: 'ชื่อเล่น',
-        gender: '0',
-        username: 'rmx001',
-        email: 'm1@gmail.com',
-        mobile: '0987654321',
-        memberType: 'member',
-        loginCount: 99,
-        loginDate: '2017-04-17 10:23:18',
-        updateDate: '2017-04-07 15:32:32',
-        registerDate: '2010-01-05 03:36:57',
-        allowMultipleLogin: false,
-        ...
-      }
-     ...
-   }
+id:{
+  'm1':{
+    id:'m1',
+    firstname:'ชื่อจริง',
+    lastname:'นามสกุล',
+    nickname:'ชื่อเล่น',
+    gender:'0',
+    username:'rmx001',
+    email:'m1@gmail.com',
+    mobile:'0987654321',
+    memberType:'member',
+    loginCount:99,
+    loginDate:'2017-04-17 10:23:18',
+    updateDate:'2017-04-07 15:32:32',
+    registerDate:'2010-01-05 03:36:57',
+    allowMultipleLogin:false,
+    ...
+  },
+  ...
+}
 </pre>
 
 username
@@ -44,12 +43,17 @@ username
 _ตัวอย่างข้อมูล_
 
 <pre>
-username:
-   { 
-     user1: { password: '1234', id: 'm1' },
-     user2: { password: '5678', id: 'm2' },
-     ...
-   }
+username:{
+  user1:{
+    password:'1234',
+    id:'m1'
+  },
+  user2:{
+    password:'5678',
+    id:'m2'
+  },
+  ...
+}
 </pre>
 
 
@@ -68,10 +72,11 @@ File ที่เกี่ยวข้อง
 
 _ตัวอย่างข้อมูล_
 <pre>
-a1:
-   { secretKey: 'abc123',
-     name: 'System Name',
-     description: 'System Description' }
+a1:{
+  secretKey:'abc123',
+  name:'System Name',
+  description:'System Description'
+}
 </pre>
 
 origin
@@ -81,11 +86,12 @@ origin
 _ตัวอย่างข้อมูล_
 
 <pre>
-origin:
-   { 
-     'https://www.allowed-website.com': { id: 'a1' },
-     ...
-   }
+origin:{
+  'https://www.allowed-website.com':{
+    id:'a1'
+  },
+  ...
+}
 </pre>
 
 key
@@ -95,11 +101,12 @@ key
 _ตัวอย่างข้อมูล_
 
 <pre>
-key:
-   { 
-     'AABBCC': { id: 'a1' },
-     ...
-   }
+key:{
+  'AABBCC':{
+    id:'a1'
+  },
+  ...
+}
 </pre>
 
 
