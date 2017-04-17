@@ -39,7 +39,8 @@ socket.emit('api', {
 | **success** | true, false |
 | **result** | &darr;&darr;&darr; |
 <pre>
-{ en: 'Hello',
+{
+  en: 'Hello',
   lo: 'ສະບາຍດີ',
   th: 'สวัสดี',
   'zh-CN': '你好',
