@@ -1,30 +1,18 @@
 Action
 =================
 
-  * [**translate**](#translate)
-    > แปลภาษา (Google Translate)
-  * [**i18nData**](#i18ndata)
-    > i18nData
-  * [**i18nMessage**](#i18nmessage)
-    > i18nMessage
-  * [**i18nUpdate**](#i18nupdate)
-    > i18nUpdate
-  * [**mainMenu**](#mainmenu)
-    > mainMenu
-  * [**screenGroup**](#screengroup)
-    > screengroup
-  * [**screenGroupUpdate**](#screengroupupdate)
-    > screenGroupUpdate
-  * [**screenGroupDelete**](#screengroupdelete)
-    > screenGroupDelete
-  * [**screen**](#screen)
-    > screen
-  * [**screenUpdate**](#screenupdate)
-    > screenUpdate
-  * [**screenDelete**](#screendelete)
-    > screenDelete
-  * [**reload**](#reload)
-    > reload
+  * [**translate**](#translate) : แปลภาษา (Google Translate)
+  * [**i18nData**](#i18ndata) : ข้อมูลภาษาต่างๆ ที่ใช้ในระบบ
+  * [**i18nMessage**](#i18nmessage) : i18nMessage
+  * [**i18nUpdate**](#i18nupdate) : i18nUpdate
+  * [**mainMenu**](#mainmenu) : mainMenu
+  * [**screenGroup**](#screengroup) : screengroup
+  * [**screenGroupUpdate**](#screengroupupdate) : screenGroupUpdate
+  * [**screenGroupDelete**](#screengroupdelete) : screenGroupDelete
+  * [**screen**](#screen) : screen
+  * [**screenUpdate**](#screenupdate) : screenUpdate
+  * [**screenDelete**](#screendelete) : screenDelete
+  * [**reload**](#reload) : reload
 
 File ที่เกี่ยวข้อง
 ---
