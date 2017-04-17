@@ -76,6 +76,15 @@ socket.emit('api', {
 
 **Required Field** : [token](#user-content-token)
 
+_ตัวอย่าง_
+<pre>
+socket.emit('api', {
+	module: 'member'
+	, action: 'multipleLoginAllow'
+	, token: 'ABC123'
+});
+</pre>
+
 **ค่าที่ส่งกลับ** : ไม่มี
 
 ***
@@ -86,6 +95,15 @@ socket.emit('api', {
 ไม่อนุญาตให้มีการใช้งานในระบบต่อ หากมีการ Login โดยใช้ Username เดียวกัน
 
 **Required Field** : [token](#token)
+
+_ตัวอย่าง_
+<pre>
+socket.emit('api', {
+	module: 'member'
+	, action: 'multipleLoginNotAllow'
+	, token: 'ABC123'
+});
+</pre>
 
 ### ค่าที่ส่งกลับ
 * [**logout**](#multipleLoginNotAllow)
