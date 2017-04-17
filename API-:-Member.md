@@ -69,7 +69,38 @@ socket.on('api-member-login', function(data){
 **basicInfo**
 ======
 ข้อมูลทั่วไปของผู้ใช้งาน
+
 **Required Field** : [token](#user-content-token)
+
+_ตัวอย่าง_
+<pre>
+socket.emit('api', {
+	module: 'member'
+	, action: 'basicInfo'
+	, token: 'ABC123'
+});
+</pre>
+
+### Error Code
+* **MBR0005** : ไม่พบข้อมูลผู้ใช้งานนี้ในระบบ
+
+### ค่าที่ส่งกลับ
+* [**api-member-basicInfo**](#basicinfo)
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **success** | true, false |
+| **result** | ```{ name: 'Remax', memberType: 'Member' }``` |
+
+* [**logout**](#multipleLoginNotAllow)
+     > ถ้าเจอ Error MBR0005 ให้ทำการ Logout ออกจากระบบ
+
+_ตัวอย่างการรับค่าที่ส่งกลับ_
+<pre>
+socket.on('logout', function(data){
+	logoutNow();
+});
+</pre>
 
 ***
 
