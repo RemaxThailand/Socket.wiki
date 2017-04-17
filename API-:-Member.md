@@ -16,6 +16,10 @@ Action
   * [**multipleLoginNotAllow**](#multipleloginnotallow)
     > ไม่อนุญาตให้มีการใช้งานในระบบต่อ หากมีการ Login โดยใช้ Username เดียวกัน
 
+File ที่เกี่ยวข้อง
+---
+* [objects/member.js](../blob/master/objects/member.js)
+
 ***
 
 
@@ -92,7 +96,7 @@ socket.emit('api', {
 | **success** | true, false |
 | **result** | ```{ name: 'Remax', memberType: 'Member' }``` |
 
-* [**logout**](#multipleLoginNotAllow)
+* [**logout**](#basicinfo)
      > ถ้าเจอ Error MBR0005 ให้ทำการ Logout ออกจากระบบ
 
 _ตัวอย่างการรับค่าที่ส่งกลับ_
@@ -107,7 +111,46 @@ socket.on('logout', function(data){
 **role**
 ======
 ข้อมูลสิทธิ์การใช้งานต่างๆ ในระบบ
+
 **Required Field** : [token](#user-content-token)
+
+_ตัวอย่าง_
+<pre>
+socket.emit('api', {
+	module: 'member'
+	, action: 'role'
+	, token: 'ABC123'
+});
+</pre>
+
+### Error Code
+* **MBR0005** : ไม่พบข้อมูลผู้ใช้งานนี้ในระบบ
+
+### ค่าที่ส่งกลับ
+* [**api-member-role**](#basicinfo)
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **success** | true, false |
+| **result** | ```[{"role":"dealer","text":"ดีลเลอร์"},{"role":"member","text":"สมาชิกทั่วไป"}]``` |
+| **memberType** | สิทธิ์การใช้งานที่ใช้งานอยู่ ณ ปัจจุบัน |
+
+* [**reload-member-role**](#role)
+     > สั่งให้ผู้ใช้ที่ใช้ Username เดียวกัน ทำการโหลดข้อมูลสิทธิ์การใช้งานต่างๆ ในระบบใหม่
+
+* [**logout**](#role)
+     > ถ้าเจอ Error MBR0005 ให้ทำการ Logout ออกจากระบบ
+
+_ตัวอย่างการรับค่าที่ส่งกลับ_
+<pre>
+socket.on('logout', function(data){
+	logoutNow();
+});
+</pre>
+
+
+***
+
 
 **roleChange**
 =======
