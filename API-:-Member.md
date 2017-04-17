@@ -161,6 +161,28 @@ socket.on('logout', function(data){
 | [**token**](#user-content-token) | [Token](#user-content-token) ที่ได้จากการ [Login](#login) |
 | **role** | ชื่อสิทธิ์ที่จะเปลี่ยนไปใช้งาน |
 
+_ตัวอย่าง_
+<pre>
+socket.emit('api', {
+	module: 'member'
+	, action: 'roleChange'
+	, token: 'ABC123'
+	, role: 'member'
+});
+</pre>
+
+### ค่าที่ส่งกลับ
+* [**api-member-role**](#basicinfo)
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **success** | true, false |
+| **result** | ```[{"role":"dealer","text":"ดีลเลอร์"},{"role":"member","text":"สมาชิกทั่วไป"}]``` |
+| **memberType** | สิทธิ์การใช้งานที่ใช้งานอยู่ ณ ปัจจุบัน |
+
+* [**reload-member-role**](#role)
+     > สั่งให้ผู้ใช้ที่ใช้ Username เดียวกัน ทำการโหลดข้อมูลสิทธิ์การใช้งานต่างๆ ในระบบใหม่
+
 ***
 
 **screen**
