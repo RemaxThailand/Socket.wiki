@@ -34,14 +34,14 @@ File ที่เกี่ยวข้อง
 | **password** | รหัสผ่าน |
 
 _ตัวอย่าง_
-<pre>
+```javascript
 socket.emit('api', {
 	module: 'member'
 	, action: 'login'
 	, username: 'm01'
 	, password: '1234'
 });
-</pre>
+```
 
 ### Error Code
 * **MBR0001** : ไม่ได้กรอกข้อมูลชื่อผู้ใช้
@@ -58,11 +58,11 @@ socket.emit('api', {
 | <a href="#" id="token"><b>token</b></a> | ค่า token ที่เข้ารหัสแล้ว |
 
 _ตัวอย่างการรับค่าที่ส่งกลับ_
-<pre>
+```javascript
 socket.on('api-member-login', function(data){
 	alert('Login Success');
 });
-</pre>
+```
 
 
 * [**alert-login**](#login)
@@ -77,13 +77,13 @@ socket.on('api-member-login', function(data){
 **Required Field** : [token](#user-content-token)
 
 _ตัวอย่าง_
-<pre>
+```javascript
 socket.emit('api', {
 	module: 'member'
 	, action: 'basicInfo'
 	, token: 'ABC123'
 });
-</pre>
+```
 
 ### Error Code
 * **MBR0005** : ไม่พบข้อมูลผู้ใช้งานนี้ในระบบ
@@ -100,11 +100,11 @@ socket.emit('api', {
      > ถ้าเจอ Error MBR0005 ให้ทำการ Logout ออกจากระบบ
 
 _ตัวอย่างการรับค่าที่ส่งกลับ_
-<pre>
+```javascript
 socket.on('logout', function(data){
 	logoutNow();
 });
-</pre>
+```
 
 ***
 
@@ -115,13 +115,13 @@ socket.on('logout', function(data){
 **Required Field** : [token](#user-content-token)
 
 _ตัวอย่าง_
-<pre>
+```javascript
 socket.emit('api', {
 	module: 'member'
 	, action: 'role'
 	, token: 'ABC123'
 });
-</pre>
+```
 
 ### Error Code
 * **MBR0005** : ไม่พบข้อมูลผู้ใช้งานนี้ในระบบ
@@ -142,11 +142,11 @@ socket.emit('api', {
      > ถ้าเจอ Error MBR0005 ให้ทำการ Logout ออกจากระบบ
 
 _ตัวอย่างการรับค่าที่ส่งกลับ_
-<pre>
+```javascript
 socket.on('logout', function(data){
 	logoutNow();
 });
-</pre>
+```
 
 
 ***
@@ -162,14 +162,14 @@ socket.on('logout', function(data){
 | **role** | ชื่อสิทธิ์ที่จะเปลี่ยนไปใช้งาน |
 
 _ตัวอย่าง_
-<pre>
+```javascript
 socket.emit('api', {
 	module: 'member'
 	, action: 'roleChange'
 	, token: 'ABC123'
 	, role: 'member'
 });
-</pre>
+```
 
 ### ค่าที่ส่งกลับ
 * [**api-member-role**](#basicinfo)
@@ -195,14 +195,14 @@ socket.emit('api', {
 | **role** | สิทธิ์การใช้งานที่ใช้งานอยู่ ณ ปัจจุบัน |
 
 _ตัวอย่าง_
-<pre>
+```javascript
 socket.emit('api', {
 	module: 'member'
 	, action: 'screen'
 	, token: 'ABC123'
 	, role: 'member'
 });
-</pre>
+```
 
 ### ค่าที่ส่งกลับ
 * [**api-member-screen**](#screen)
@@ -268,13 +268,13 @@ socket.emit('api', {
 **Required Field** : [token](#user-content-token)
 
 _ตัวอย่าง_
-<pre>
+```javascript
 socket.emit('api', {
 	module: 'member'
 	, action: 'multipleLoginAllow'
 	, token: 'ABC123'
 });
-</pre>
+```
 
 **ค่าที่ส่งกลับ** : ไม่มี
 
@@ -288,22 +288,22 @@ socket.emit('api', {
 **Required Field** : [token](#token)
 
 _ตัวอย่าง_
-<pre>
+```javascript
 socket.emit('api', {
 	module: 'member'
 	, action: 'multipleLoginNotAllow'
 	, token: 'ABC123'
 });
-</pre>
+```
 
 ### ค่าที่ส่งกลับ
 * [**logout**](#multipleLoginNotAllow)
      > แจ้งเพื่อให้ User ที่ Login ล่าสุด ให้ทำการ Logout ออกจากระบบ
 
 _ตัวอย่างการรับค่าที่ส่งกลับ_
-<pre>
+```javascript
 socket.on('logout', function(data){
 	logoutNow();
 });
-</pre>
+```
 ***
