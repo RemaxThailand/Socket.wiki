@@ -3,12 +3,14 @@ Action
 
   * [**login**](#login)
     > ตรวจสอบชื่อผู้ใช้งานและรหัสผ่าน เพื่อเข้าสู่ระบบ
+  * [**basicInfo**](#basicinfo)
+    > ข้อมูลทั่วไปของผู้ใช้งาน
   * [**role**](#role)
-    > ข้อมูลระบบต่างๆ ที่เรียกใช้งาน APIบ
-  * [**roleChange**](#roleChange)
-    > ข้อมูลระบบต่างๆ ที่เรียกใช้งาน APIบ
+    > ข้อมูลสิทธิ์การใช้งานต่างๆ ในระบบ
+  * [**roleChange**](#rolechange)
+    > เปลี่ยนสิทธิ์การใช้งานในระบบ
   * [**screen**](#screen)
-    > ข้อมูลระบบต่างๆ ที่เรียกใช้งาน APIบ
+    > ข้อมูลหน้าจอระบบที่ผู้ใช้งานมีสิทธิ์ใช้งานได้
   * [**multipleLoginAllow**](#multipleloginallow)
     > อนุญาตให้มีการใช้งานในระบบต่อไปได้ หากมีการ Login โดยใช้ Username เดียวกัน
   * [**multipleLoginNotAllow**](#multipleloginnotallow)
@@ -64,17 +66,26 @@ socket.on('api-member-login', function(data){
 
 ***
 
+**basicInfo**
+======
+ข้อมูลทั่วไปของผู้ใช้งาน
+**Required Field** : [token](#user-content-token)
+
+***
 
 **role**
 ======
+ข้อมูลสิทธิ์การใช้งานต่างๆ ในระบบ
 **Required Field** : [token](#user-content-token)
 
 **roleChange**
 =======
+เปลี่ยนสิทธิ์การใช้งานในระบบ
 **Required Field** : [token](#user-content-token)
 
 **screen**
 ========
+ข้อมูลหน้าจอระบบที่ผู้ใช้งานมีสิทธิ์ใช้งานได้
 **Required Field** : [token](#user-content-token)
 
 **multipleLoginAllow**
