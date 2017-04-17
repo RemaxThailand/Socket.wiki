@@ -3,7 +3,7 @@ Socket API
 
   * [ภาพรวมระบบ](#gh-md-toc)
   * [ตัวแปรหลักในระบบ](#installation)
-    * [Memory](./Parameter-:-Memory)
+    * [Memory](./ตัวแปรหลักในระบบ-:-Memory)
     * [Node.js](./NodeJsParameter)
   * [API](#usage)
     * [Member](./APIMember)
