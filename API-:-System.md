@@ -274,7 +274,7 @@ socket.emit('api', {
 | ------------- |-------------|
 | **success** | true, false |
 | **result** | &darr;&darr;&darr; |
-
+<pre>
 [
   {
     id:'0001',
