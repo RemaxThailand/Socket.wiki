@@ -432,6 +432,42 @@ socket.emit('api', {
 | **ja** | คำแปลชื่อเมนูภาษาญี่ปุ่น |
 | **cn** | คำแปลชื่อเมนูภาษาจีน |
 
+_ตัวอย่าง_
+```javascript
+socket.emit('api', {
+	module: 'system'
+	, action: 'screenUpdate'
+	, token: 'ABC123'
+	, id: 's7'
+	, link: '/hello/world'
+	, icon: 'heart'
+	, en: 'Hello'
+	, th: 'สวัสดี'
+	, lo: 'ສະບາຍດີ'
+	, ja: '你好'
+	, cn: 'こんにちは'
+});
+```
+
+### ค่าที่ส่งกลับ
+* [**api-system-screenUpdate**](#screenupdate)
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **success** | true, false |
+
+* [**reload-memberScreen**](#screenupdate) : ส่ง Trigger ไปบอกผู้ใช้งานในระบบ ให้ทำการโหลดหน้าจอใหม่
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **screen** | รหัสเมนูที่ทำการเพิ่มหรือแก้ไข |
+
+* [**create-screen**](#screenupdate) : ส่ง Trigger ไปบอกผู้ใช้งานในระบบว่า มีการเพิ่มเมนูเข้ามาในระบบใหม่
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **screen** | รหัสเมนูที่ทำการเพิ่มหรือแก้ไข |
+
 ***
 
 **screenDelete**
@@ -460,7 +496,7 @@ socket.emit('api', {
 | ------------- |-------------|
 | **success** | true, false |
 
-* [**reload-memberScreen**](#screendelete) : ส่ง Trigger ไปบอกผู้ใช้งานในระบบ ให้ทำการโหลดเมนูใหม่
+* [**reload-memberScreen**](#screendelete) : ส่ง Trigger ไปบอกผู้ใช้งานในระบบ ให้ทำการโหลดหน้าจอใหม่
 
 | ตัวแปร | ค่า |
 | ------------- |-------------|
