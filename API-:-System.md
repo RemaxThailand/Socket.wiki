@@ -69,6 +69,7 @@ socket.emit('api', {
 | [**token**](./API-%3A-Member/#user-content-token) | [Token](./API-%3A-Member/#user-content-token) ที่ได้จากการ [Login](./API-%3A-Member/#login) |
 | **message** | ข้อความที่จะแปล |
 | **from** | ภาษาต้นทางที่จะแปล |
+| [system] | ชื่อระบบ (ถ้าไม่ส่งค่ามา จะเป็นค่าระบบที่เรียกใช้งาน API) |
 
 _ตัวอย่าง_
 ```javascript
@@ -90,11 +91,28 @@ socket.emit('api', {
 | **result** | &darr;&darr;&darr; |
 <pre>
 {
-  en: 'Hello',
-  lo: 'ສະບາຍດີ',
-  th: 'สวัสดี',
-  'zh-CN': '你好',
-  ja: 'こんにちは'
+  "en":"Hello",
+  "lo":"ສະບາຍດີ",
+  "th":"สวัสดี",
+  "zh-CN":"你好",
+  "ja":"こんにちは"
+}
+</pre>
+
+* [**updatei18n**](#i18nupdate) : ส่ง Trigger ไปบอกผู้ใช้งานในระบบว่า มีข้อความ Update มาใหม่
+
+_ตัวอย่างข้อมูล_
+<pre>
+{
+  "system":"S1",
+  "message":"Hello",
+  "result":{
+    "en":"Hello",
+    "lo":"ສະບາຍດີ",
+    "th":"สวัสดี",
+    "zh-CN":"你好",
+    "ja":"こんにちは"
+  }
 }
 </pre>
 
@@ -160,7 +178,7 @@ socket.emit('api', {
 
 **i18nMessage**
 ======
-แปลข้อความในภาษาที่ใช้ในระบบ 
+แปลข้อความในภาษาที่ใช้ในระบบ ถ้าคำใดไม่มีการแปลไว้ในระบบ ข้อความที่ส่งกลับจะเป็นค่า key ที่ส่งมา
 
 | Required Field | รายละเอียด |
 | ------------- |-------------|
