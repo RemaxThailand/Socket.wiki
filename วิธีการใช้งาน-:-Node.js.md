@@ -1,4 +1,4 @@
-ติดตั้ง Packages socket.io-client
+ติดตั้ง Packages
 ----
 ```Shell
 npm i socket.io-client
