@@ -5,7 +5,7 @@ Socket API
   * [ตัวแปรหลักในระบบ](#installation)
     - [x] [Memory](./ตัวแปรหลักในระบบ-:-Memory) ![](https://src.remaxthailand.co.th/img/web/icon/update.gif)
     - [ ] [Node.js](./NodeJsParameter)
-  * [API](#usage)
+  * **API**
     - [x] [Member](./API-:-Member) ![](https://src.remaxthailand.co.th/img/web/icon/update.gif)
     - [ ] [Product](./API-:-Product)
     - [ ] [Cart](./API-:-Cart)
