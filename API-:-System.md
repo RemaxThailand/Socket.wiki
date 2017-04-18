@@ -205,53 +205,6 @@ socket.emit('api', {
 
 ***
 
-**mainMenu**
-======
-ข้อมูลเมนูหลักของระบบ
-
-**Required Field** : [token](./API-%3A-Member/#user-content-token)
-
-_ตัวอย่าง_
-```javascript
-socket.emit('api', {
-	module: 'system'
-	, action: 'mainMenu'
-	, token: 'ABC123'
-});
-```
-
-### ค่าที่ส่งกลับ
-* [**api-system-mainMenu**](#mainmenu)
-
-| ตัวแปร | ค่า |
-| ------------- |-------------|
-| **success** | true, false |
-| **result** | &darr;&darr;&darr; |
-<pre>
-[
-  {
-    id:'customer',
-    icon:'github-alt',
-    using:1,
-    name:'ลูกค้า'
-  },
-  {
-    id:'report',
-    icon:'bar-chart-o',
-    using:19,
-    name:'รายงาน'
-  },
-  {
-    id:'sales',
-    icon:'cart-arrow-down',
-    using:4,
-    name:'การขาย'
-  }
-]
-</pre>
-
-***
-
 **screenGroup**
 ======
 ข้อมูลกลุ่มของเมนูหลักในระบบ
@@ -277,13 +230,13 @@ socket.emit('api', {
 <pre>
 [
   {
-    id:'0001',
+    id:'g1',
     name:'เมนูหลัก',
     using:93,
     key:'main-navigation'
   },
   {
-    id:'0002',
+    id:'g2',
     name:'จัดการระบบ',
     using:3,
     key:'system-management'
@@ -308,12 +261,68 @@ screenGroupUpdate
 | [**token**](./API-%3A-Member/#user-content-token) | [Token](./API-%3A-Member/#user-content-token) ที่ได้จากการ [Login](./API-%3A-Member/#login) |
 | **id** | รหัสเมนู |
 
+_ตัวอย่าง_
+```javascript
+socket.emit('api', {
+	module: 'system'
+	, action: 'screenGroupDelete'
+	, token: 'ABC123'
+	, id: 'g1'
+});
+
 ### ค่าที่ส่งกลับ
 * [**api-system-screenGroupDelete**](#screengroupdelete)
 
 | ตัวแปร | ค่า |
 | ------------- |-------------|
 | **success** | true, false |
+
+***
+
+**mainMenu**
+======
+ข้อมูลเมนูหลักของระบบ
+
+**Required Field** : [token](./API-%3A-Member/#user-content-token)
+
+_ตัวอย่าง_
+```javascript
+socket.emit('api', {
+	module: 'system'
+	, action: 'mainMenu'
+	, token: 'ABC123'
+});
+```
+
+### ค่าที่ส่งกลับ
+* [**api-system-mainMenu**](#mainmenu)
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **success** | true, false |
+| **result** | &darr;&darr;&darr; |
+<pre>
+[
+  {
+    id:'m1',
+    icon:'github-alt',
+    using:1,
+    name:'ลูกค้า'
+  },
+  {
+    id:'m2',
+    icon:'bar-chart-o',
+    using:19,
+    name:'รายงาน'
+  },
+  {
+    id:'m3',
+    icon:'cart-arrow-down',
+    using:4,
+    name:'การขาย'
+  }
+]
+</pre>
 
 ***
 
@@ -342,21 +351,21 @@ socket.emit('api', {
 <pre>
 [
   {
-    id:'dashboard',
+    id:'s1',
     icon:'dashboard',
     using:14,
     isMain:true,
     name:'ภาพรวมระบบ'
   },
   {
-    id:'member-profile',
+    id:'s2',
     icon:'user-circle',
     using:14,
     isMain:true,
     name:'ข้อมูลส่วนตัว'
   },
   {
-    id:'cart',
+    id:'s3',
     icon:'shopping-basket',
     using:2,
     isMain:true,
@@ -382,6 +391,16 @@ screenUpdate
 | ------------- |-------------|
 | [**token**](./API-%3A-Member/#user-content-token) | [Token](./API-%3A-Member/#user-content-token) ที่ได้จากการ [Login](./API-%3A-Member/#login) |
 | **id** | รหัสเมนู |
+
+_ตัวอย่าง_
+```javascript
+socket.emit('api', {
+	module: 'system'
+	, action: 'screenDelete'
+	, token: 'ABC123'
+	, id: 's1'
+});
+```
 
 ### ค่าที่ส่งกลับ
 * [**api-system-screenDelete**](#screendelete)
