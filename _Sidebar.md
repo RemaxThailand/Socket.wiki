@@ -2,7 +2,10 @@ Socket API
 =================
 
   * [ภาพรวม](#gh-md-toc)
-  * [ตัวอย่างวิธีการใช้งาน](./ตัวอย่างวิธีการใช้งาน)
+  * **ตัวอย่างวิธีการใช้งาน**
+    - [ ] [JavaScript](./วิธีการใช้งาน-:-JavaScript)
+    - [ ] [Node.js](./วิธีการใช้งาน-:-Node.js)
+    - [ ] [C#](./วิธีการใช้งาน-:-C#)
   * **ตัวแปรหลัก**
     - [x] [Memory](./ตัวแปรหลักในระบบ-:-Memory) ![](https://src.remaxthailand.co.th/img/web/icon/update.gif)
     - [ ] [Node.js](./NodeJsParameter)
