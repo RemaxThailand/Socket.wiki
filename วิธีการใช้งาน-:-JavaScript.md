@@ -25,4 +25,3 @@
 ศึกษาเพิ่มเติมได้ที่
 ---
 * [Socket.IO : Client API](https://socket.io/docs/client-api)
-### 
