@@ -14,6 +14,11 @@ Method การทำงานต่างๆ ที่ใช้งานบ่
 require('./objects/util')
 ```
 
+_ตัวอย่างการใช้งาน_
+```JavaScript
+util.responseToSender(socket, name, { success: true });
+```
+
 ***
 
 [io](https://www.npmjs.com/package/socket.io)
@@ -23,6 +28,10 @@ Socket.IO Server
 require('socket.io')
 ```
 
+_ตัวอย่างการใช้งาน_
+```JavaScript
+var online = io.sockets.connected;
+```
 ***
 
 [colors](https://www.npmjs.com/package/colors)
@@ -32,6 +41,10 @@ require('socket.io')
 require('colors/safe')
 ```
 
+_ตัวอย่างการใช้งาน_
+```JavaScript
+console.log(colors.bold.magenta('Remax')+colors.green('Thailand'));
+```
 ***
 
 [bluebird](https://www.npmjs.com/package/bluebird)
@@ -60,4 +73,4 @@ clientSocket
 
 [memory](./ตัวแปรหลักในระบบ-:-Memory)
 ----
-ข้อมูลต่างๆ ในระบบที่ใช้งานบ่อยๆ
+ข้อมูลต่างๆ ในระบบที่มีการเรียกใช้เป็นประจำ
