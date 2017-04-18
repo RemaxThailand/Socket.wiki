@@ -260,6 +260,21 @@ socket.emit('api', {
 | **ja** | คำแปลชื่อเมนูภาษาญี่ปุ่น |
 | **cn** | คำแปลชื่อเมนูภาษาจีน |
 
+_ตัวอย่าง_
+```javascript
+socket.emit('api', {
+	module: 'system'
+	, action: 'screenGroupUpdate'
+	, token: 'ABC123'
+	, id: 'g3'
+	, en: 'Hello'
+	, th: 'สวัสดี'
+	, lo: 'ສະບາຍດີ'
+	, ja: '你好'
+	, cn: 'こんにちは'
+});
+```
+
 ### ค่าที่ส่งกลับ
 * [**api-system-screenGroupUpdate**](#screengroupupdate)
 
@@ -267,7 +282,7 @@ socket.emit('api', {
 | ------------- |-------------|
 | **success** | true, false |
 
-* [**reload-memberScreen**](#screengroupupdate) : ส่ง Trigger ไปบอกผู้ใช้งานในระบบ ให้ทำการโหลดหน้าจอนั้นใหม่
+* [**reload-memberScreen**](#screengroupupdate) : ส่ง Trigger ไปบอกผู้ใช้งานในระบบ ให้ทำการโหลดหน้าจอใหม่
 
 | ตัวแปร | ค่า |
 | ------------- |-------------|
