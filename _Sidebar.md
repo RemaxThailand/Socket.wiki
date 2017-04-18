@@ -7,7 +7,7 @@ Socket API
     * [C#](./วิธีการใช้งาน-:-C%23)
   * **ตัวแปรหลัก**
     * [Memory](./ตัวแปรหลักในระบบ-:-Memory) ![](https://src.remaxthailand.co.th/img/web/icon/update.gif)
-    - [ ] [Node.js](./NodeJsParameter)
+    - [ ] [Node.js](./ตัวแปรหลักในระบบ-:-Node.js)
   * **API**
     * [Member](./API-:-Member)
     - [ ] [Product](./API-:-Product)
