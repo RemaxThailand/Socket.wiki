@@ -1,6 +1,6 @@
 ```html
-<script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.slim.min.js'></script>
-<script src='https://cdnjs.cloudflare.com/ajax/libs/socket.io/1.7.3/socket.io.slim.min.js'></script>
+<script src='js/jquery/3.2.1/jquery.min.js'></script>
+<script src='js/socket.io/1.7.3/socket.io.min.js'></script>
 
 <script type="text/javascript">
   $(function () {
