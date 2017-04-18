@@ -5,7 +5,7 @@ Action
   * [**i18nUpdate**](#i18nupdate) : แปลภาษาจาก Google Translate (เก็บข้อมูลลงในระบบ)
   * [**i18nData**](#i18ndata) : ข้อมูลภาษาที่ใช้ในระบบทั้งหมด
   * [**i18nMessage**](#i18nmessage) : แปลข้อความในภาษาที่ใช้ในระบบ
-  * [**mainMenu**](#mainmenu) : mainMenu
+  * [**mainMenu**](#mainmenu) : ข้อมูลเมนูหลักของระบบ
   * [**screenGroup**](#screengroup) : screengroup
   * [**screenGroupUpdate**](#screengroupupdate) : screenGroupUpdate
   * [**screenGroupDelete**](#screengroupdelete) : screenGroupDelete
@@ -207,7 +207,48 @@ socket.emit('api', {
 
 **mainMenu**
 ======
-mainMenu
+ข้อมูลเมนูหลักของระบบ
+
+**Required Field** : [token](./API-%3A-Member/#user-content-token)
+
+_ตัวอย่าง_
+```javascript
+socket.emit('api', {
+	module: 'system'
+	, action: 'mainMenu'
+	, token: 'ABC123'
+});
+```
+
+### ค่าที่ส่งกลับ
+* [**api-system-mainMenu**](#mainmenu)
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **success** | true, false |
+| **result** | &darr;&darr;&darr; |
+<pre>
+[
+  {
+    id:'customer',
+    icon:'github-alt',
+    using:1,
+    name:'ลูกค้า'
+  },
+  {
+    id:'report',
+    icon:'bar-chart-o',
+    using:19,
+    name:'รายงาน'
+  },
+  {
+    id:'sales',
+    icon:'cart-arrow-down',
+    using:4,
+    name:'การขาย'
+  }
+]
+</pre>
 
 ***
 
