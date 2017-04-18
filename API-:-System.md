@@ -88,16 +88,6 @@ socket.emit('api', {
 | ตัวแปร | ค่า |
 | ------------- |-------------|
 | **success** | true, false |
-| **result** | &darr;&darr;&darr; |
-<pre>
-{
-  "en":"Hello",
-  "lo":"ສະບາຍດີ",
-  "th":"สวัสดี",
-  "zh-CN":"你好",
-  "ja":"こんにちは"
-}
-</pre>
 
 * [**updatei18n**](#i18nupdate) : ส่ง Trigger ไปบอกผู้ใช้งานในระบบว่า มีข้อความ Update มาใหม่
 
