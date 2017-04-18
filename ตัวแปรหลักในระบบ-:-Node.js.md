@@ -21,19 +21,6 @@ util.responseToSender(socket, name, { success: true });
 
 ***
 
-[io](https://www.npmjs.com/package/socket.io)
-----
-Socket.IO Server
-```JavaScript
-require('socket.io')
-```
-
-_ตัวอย่างการใช้งาน_
-```JavaScript
-var online = io.sockets.connected;
-```
-***
-
 [colors](https://www.npmjs.com/package/colors)
 ----
 การพิมพ์ข้อความออกทางหน้าจอให้มีสีต่างๆ
@@ -61,6 +48,20 @@ bluebird.bind({}).then(function() {
 }).then(function() {
   job2();
 });
+```
+
+***
+
+[io](https://www.npmjs.com/package/socket.io)
+----
+Socket.IO Server
+```JavaScript
+require('socket.io')
+```
+
+_ตัวอย่างการใช้งาน_
+```JavaScript
+var online = io.sockets.connected;
 ```
 
 ***
