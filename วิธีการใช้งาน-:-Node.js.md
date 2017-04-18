@@ -1,4 +1,4 @@
-ติดตั้ง Packages
+ติดตั้ง Packages [socket.io-client](https://www.npmjs.com/package/socket.io-client) ![NPM version](https://badge.fury.io/js/socket.io-client.svg)
 ----
 ```Shell
 npm i socket.io-client
