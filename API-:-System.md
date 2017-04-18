@@ -8,10 +8,10 @@ Action
   * [**mainMenu**](#mainmenu) : ข้อมูลเมนูหลักของระบบ
   * [**screenGroup**](#screengroup) : ข้อมูลกลุ่มของเมนูหลักในระบบ
   * [**screenGroupUpdate**](#screengroupupdate) : screenGroupUpdate
-  * [**screenGroupDelete**](#screengroupdelete) : screenGroupDelete
+  * [**screenGroupDelete**](#screengroupdelete) : ลบข้อมูลกลุ่มของเมนูหลักในระบบ
   * [**screen**](#screen) : ข้อมูลเมนูในระบบ
   * [**screenUpdate**](#screenupdate) : screenUpdate
-  * [**screenDelete**](#screendelete) : screenDelete
+  * [**screenDelete**](#screendelete) : ลบข้อมูลเมนูในระบบ
   * [**reload**](#reload) : reload
 
 File ที่เกี่ยวข้อง
@@ -301,7 +301,19 @@ screenGroupUpdate
 
 **screenGroupDelete**
 ======
-screenGroupDelete
+ลบข้อมูลกลุ่มของเมนูหลักในระบบ
+
+| Required Field | รายละเอียด |
+| ------------- |-------------|
+| [**token**](./API-%3A-Member/#user-content-token) | [Token](./API-%3A-Member/#user-content-token) ที่ได้จากการ [Login](./API-%3A-Member/#login) |
+| **id** | รหัสเมนู |
+
+### ค่าที่ส่งกลับ
+* [**api-system-screenGroupDelete**](#screengroupdelete)
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **success** | true, false |
 
 ***
 
@@ -364,7 +376,19 @@ screenUpdate
 
 **screenDelete**
 ======
-screenDelete
+ลบข้อมูลเมนูในระบบ
+
+| Required Field | รายละเอียด |
+| ------------- |-------------|
+| [**token**](./API-%3A-Member/#user-content-token) | [Token](./API-%3A-Member/#user-content-token) ที่ได้จากการ [Login](./API-%3A-Member/#login) |
+| **id** | รหัสเมนู |
+
+### ค่าที่ส่งกลับ
+* [**api-system-screenDelete**](#screendelete)
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **success** | true, false |
 
 ***
 
