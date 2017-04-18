@@ -10,11 +10,11 @@ Socket API
     - [x] [Memory](./ตัวแปรหลักในระบบ-:-Memory) ![](https://src.remaxthailand.co.th/img/web/icon/update.gif)
     - [ ] [Node.js](./NodeJsParameter)
   * **API**
-    - [x] [Member](./API-:-Member) ![](https://src.remaxthailand.co.th/img/web/icon/update.gif)
+    - [x] [Member](./API-:-Member)
     - [ ] [Product](./API-:-Product)
     - [ ] [Cart](./API-:-Cart)
     - [ ] [Order](./API-:-Order)
-    - [x] [System](./API-:-System) ![](https://src.remaxthailand.co.th/img/web/icon/update.gif)
+    - [x] [System](./API-:-System)
     - [ ] [Inventory](./API-:-Inventory)
     - [ ] [Shop](./API-:-Shop)
     - [ ] [Report](./API-:-Report)
