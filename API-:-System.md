@@ -6,7 +6,7 @@ Action
   * [**i18nData**](#i18ndata) : ข้อมูลภาษาที่ใช้ในระบบทั้งหมด
   * [**i18nMessage**](#i18nmessage) : แปลข้อความในภาษาที่ใช้ในระบบ
   * [**mainMenu**](#mainmenu) : ข้อมูลเมนูหลักของระบบ
-  * [**screenGroup**](#screengroup) : screengroup
+  * [**screenGroup**](#screengroup) : ข้อมูลกลุ่มของเมนูหลักในระบบ
   * [**screenGroupUpdate**](#screengroupupdate) : screenGroupUpdate
   * [**screenGroupDelete**](#screengroupdelete) : screenGroupDelete
   * [**screen**](#screen) : screen
@@ -254,7 +254,42 @@ socket.emit('api', {
 
 **screenGroup**
 ======
-screengroup
+ข้อมูลกลุ่มของเมนูหลักในระบบ
+
+**Required Field** : [token](./API-%3A-Member/#user-content-token)
+
+_ตัวอย่าง_
+```javascript
+socket.emit('api', {
+	module: 'system'
+	, action: 'screenGroup'
+	, token: 'ABC123'
+});
+```
+
+### ค่าที่ส่งกลับ
+* [**api-system-screenGroup**](#screengroup)
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **success** | true, false |
+| **result** | &darr;&darr;&darr; |
+
+[
+  {
+    id:'0001',
+    name:'เมนูหลัก',
+    using:93,
+    key:'main-navigation'
+  },
+  {
+    id:'0002',
+    name:'จัดการระบบ',
+    using:3,
+    key:'system-management'
+  }
+]
+</pre>
 
 ***
 
