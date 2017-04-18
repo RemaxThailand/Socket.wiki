@@ -6,11 +6,11 @@ Action
   * [**i18nData**](#i18ndata) : ข้อมูลภาษาที่ใช้ในระบบทั้งหมด
   * [**i18nMessage**](#i18nmessage) : แปลข้อความในภาษาที่ใช้ในระบบ
   * [**screenGroup**](#screengroup) : ข้อมูลกลุ่มของเมนูหลักในระบบ
-  * [**screenGroupUpdate**](#screengroupupdate) : screenGroupUpdate
+  * [**screenGroupUpdate**](#screengroupupdate) : เพิ่มหรือแก้ไขข้อมูลกลุ่มของเมนูหลักในระบบ
   * [**screenGroupDelete**](#screengroupdelete) : ลบข้อมูลกลุ่มของเมนูหลักในระบบ
   * [**mainScreen**](#mainscreen) : ข้อมูลเมนูหลักของระบบ
   * [**screen**](#screen) : ข้อมูลเมนูย่อยในระบบ
-  * [**screenUpdate**](#screenupdate) : screenUpdate
+  * [**screenUpdate**](#screenupdate) : เพิ่มหรือแก้ไขข้อมูลเมนูย่อยในระบบ
   * [**screenDelete**](#screendelete) : ลบข้อมูลเมนูย่อยในระบบ
   * [**reload**](#reload) : reload
 
@@ -248,7 +248,30 @@ socket.emit('api', {
 
 **screenGroupUpdate**
 ======
-screenGroupUpdate
+เพิ่มหรือแก้ไขข้อมูลกลุ่มของเมนูหลักในระบบ
+
+| Required Field | รายละเอียด |
+| ------------- |-------------|
+| [**token**](./API-%3A-Member/#user-content-token) | [Token](./API-%3A-Member/#user-content-token) ที่ได้จากการ [Login](./API-%3A-Member/#login) |
+| **id** | รหัสกลุ่มของเมนู |
+| **en** | คำแปลชื่อเมนูภาษาอังกฤษ |
+| **th** | คำแปลชื่อเมนูภาษาไทย |
+| **lo** | คำแปลชื่อเมนูภาษาลาว |
+| **ja** | คำแปลชื่อเมนูภาษาญี่ปุ่น |
+| **cn** | คำแปลชื่อเมนูภาษาจีน |
+
+### ค่าที่ส่งกลับ
+* [**api-system-screenGroupUpdate**](#screengroupupdate)
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **success** | true, false |
+
+* [**reload-memberScreen**](#screengroupupdate) : ส่ง Trigger ไปบอกผู้ใช้งานในระบบ ให้ทำการโหลดหน้าจอนั้นใหม่
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **screen** | 'common' |
 
 ***
 
@@ -380,7 +403,19 @@ socket.emit('api', {
 
 **screenUpdate**
 ======
-screenUpdate
+เพิ่มหรือแก้ไขข้อมูลเมนูย่อยในระบบ
+
+| Required Field | รายละเอียด |
+| ------------- |-------------|
+| [**token**](./API-%3A-Member/#user-content-token) | [Token](./API-%3A-Member/#user-content-token) ที่ได้จากการ [Login](./API-%3A-Member/#login) |
+| **id** | รหัสของเมนู |
+| **link** | URL ของเมนู |
+| [**icon**](http://fontawesome.io/icons/) | [ไอคอน](http://fontawesome.io/icons/)ของเมนู |
+| **en** | คำแปลชื่อเมนูภาษาอังกฤษ |
+| **th** | คำแปลชื่อเมนูภาษาไทย |
+| **lo** | คำแปลชื่อเมนูภาษาลาว |
+| **ja** | คำแปลชื่อเมนูภาษาญี่ปุ่น |
+| **cn** | คำแปลชื่อเมนูภาษาจีน |
 
 ***
 
