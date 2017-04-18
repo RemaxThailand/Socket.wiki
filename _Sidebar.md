@@ -6,8 +6,8 @@ Socket API
     * [Node.js](./วิธีการใช้งาน-:-Node.js)
     * [C#](./วิธีการใช้งาน-:-C%23)
   * **ตัวแปรหลัก**
-    * [Memory](./ตัวแปรหลักในระบบ-:-Memory) ![](https://src.remaxthailand.co.th/img/web/icon/update.gif)
-    - [ ] [Node.js](./ตัวแปรหลักในระบบ-:-Node.js)
+    * [Memory](./ตัวแปรหลักในระบบ-:-Memory)
+    * [Node.js](./ตัวแปรหลักในระบบ-:-Node.js)
   * **API**
     * [Member](./API-:-Member)
     - [ ] [Product](./API-:-Product)
