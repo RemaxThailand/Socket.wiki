@@ -9,7 +9,7 @@ PM> Install-Package SocketIoClientDotNet -Version 0.9.13
 ```C#
 using Quobject.SocketIoClientDotNet.Client;
 
-var socket = IO.Socket('https://www.remaxthailand.co.th');
+var socket = IO.Socket("https://www.remaxthailand.co.th");
 
 // ตัวอย่างการรับค่าที่ส่งมาจาก Server
 socket.On("online", (data) =>
@@ -22,9 +22,9 @@ socket.On("online", (data) =>
 socket.On(Socket.EVENT_CONNECT, () =>
 {
   socket.Emit("api", {
-    module: 'member'
-    , action: 'basicInfo'
-    , token: 'ABC123'
+    module: "member"
+    , action: "basicInfo"
+    , token: "ABC123"
   });
 });
 
