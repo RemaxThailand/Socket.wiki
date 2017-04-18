@@ -514,4 +514,25 @@ socket.emit('api', {
 ======
 สั่งให้ระบบทำการโหลดข้อมูลต่างๆ ในระบบใหม่อีกครั้ง
 
+| Required Field | รายละเอียด |
+| ------------- |-------------|
+| [**token**](./API-%3A-Member/#user-content-token) | [Token](./API-%3A-Member/#user-content-token) ที่ได้จากการ [Login](./API-%3A-Member/#login) |
+| **data** | รหัสคำสั่งต่างๆ |
+
+_ตัวอย่าง_
+```javascript
+socket.emit('api', {
+	module: 'system'
+	, action: 'reload'
+	, token: 'ABC123'
+	, data: 'memberInfo'
+});
+
+### ค่าที่ส่งกลับ
+* [**api-system-reload**](#reload)
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **success** | true, false |
+
 ***
