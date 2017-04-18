@@ -5,10 +5,10 @@ Action
   * [**i18nUpdate**](#i18nupdate) : แปลภาษาจาก Google Translate (เก็บข้อมูลลงในระบบ)
   * [**i18nData**](#i18ndata) : ข้อมูลภาษาที่ใช้ในระบบทั้งหมด
   * [**i18nMessage**](#i18nmessage) : แปลข้อความในภาษาที่ใช้ในระบบ
-  * [**mainMenu**](#mainmenu) : ข้อมูลเมนูหลักของระบบ
   * [**screenGroup**](#screengroup) : ข้อมูลกลุ่มของเมนูหลักในระบบ
   * [**screenGroupUpdate**](#screengroupupdate) : screenGroupUpdate
   * [**screenGroupDelete**](#screengroupdelete) : ลบข้อมูลกลุ่มของเมนูหลักในระบบ
+  * [**mainMenu**](#mainmenu) : ข้อมูลเมนูหลักของระบบ
   * [**screen**](#screen) : ข้อมูลเมนูในระบบ
   * [**screenUpdate**](#screenupdate) : screenUpdate
   * [**screenDelete**](#screendelete) : ลบข้อมูลเมนูในระบบ
