@@ -9,7 +9,7 @@ Action
   * [**screenGroup**](#screengroup) : ข้อมูลกลุ่มของเมนูหลักในระบบ
   * [**screenGroupUpdate**](#screengroupupdate) : screenGroupUpdate
   * [**screenGroupDelete**](#screengroupdelete) : screenGroupDelete
-  * [**screen**](#screen) : screen
+  * [**screen**](#screen) : ข้อมูลเมนูในระบบ
   * [**screenUpdate**](#screenupdate) : screenUpdate
   * [**screenDelete**](#screendelete) : screenDelete
   * [**reload**](#reload) : reload
@@ -307,7 +307,52 @@ screenGroupDelete
 
 **screen**
 ======
-screen
+ข้อมูลเมนูในระบบ
+
+**Required Field** : [token](./API-%3A-Member/#user-content-token)
+
+_ตัวอย่าง_
+```javascript
+socket.emit('api', {
+	module: 'system'
+	, action: 'screen'
+	, token: 'ABC123'
+});
+```
+
+### ค่าที่ส่งกลับ
+* [**api-system-screen**](#screen)
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **success** | true, false |
+| **result** | &darr;&darr;&darr; |
+<pre>
+[
+  {
+    id:'dashboard',
+    icon:'dashboard',
+    using:14,
+    isMain:true,
+    name:'ภาพรวมระบบ'
+  },
+  {
+    id:'member-profile',
+    icon:'user-circle',
+    using:14,
+    isMain:true,
+    name:'ข้อมูลส่วนตัว'
+  },
+  {
+    id:'cart',
+    icon:'shopping-basket',
+    using:2,
+    isMain:true,
+    name:'ตะกร้าสินค้า'
+  },
+  ...
+]
+</pre>
 
 ***
 
