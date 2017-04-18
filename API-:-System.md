@@ -269,6 +269,7 @@ socket.emit('api', {
 	, token: 'ABC123'
 	, id: 'g1'
 });
+````
 
 ### ค่าที่ส่งกลับ
 * [**api-system-screenGroupDelete**](#screengroupdelete)
