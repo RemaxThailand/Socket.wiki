@@ -63,6 +63,8 @@ _ตัวอย่างการใช้งาน_
 ```JavaScript
 var online = io.sockets.connected;
 ```
+* **socket.id** : รหัส Socket ของ Client ที่ทำการเชื่อมต่อเข้ามา
+* **socket.handshake.headers** : ค่า Request Headers ของ Client ที่ทำการเชื่อมต่อเข้ามา
 
 ***
 
