@@ -527,6 +527,7 @@ socket.emit('api', {
 	, token: 'ABC123'
 	, data: 'memberInfo'
 });
+```
 
 ### ค่าที่ส่งกลับ
 * [**api-system-reload**](#reload)
