@@ -282,7 +282,7 @@ socket.emit('api', {
 | ------------- |-------------|
 | **success** | true, false |
 
-* [**reload-memberScreen**](#screengroupupdate) : ส่ง Trigger ไปบอกผู้ใช้งานในระบบ ให้ทำการโหลดหน้าจอใหม่
+* [**reload-memberScreen**](#screengroupupdate) : ส่ง Trigger ไปบอกผู้ใช้งานในระบบ ให้ทำการโหลดเมนูใหม่
 
 | ตัวแปร | ค่า |
 | ------------- |-------------|
@@ -460,7 +460,7 @@ socket.emit('api', {
 | ------------- |-------------|
 | **success** | true, false |
 
-* [**reload-memberScreen**](#screendelete) : ส่ง Trigger ไปบอกผู้ใช้งานในระบบ ให้ทำการโหลดหน้าจอนั้นใหม่
+* [**reload-memberScreen**](#screendelete) : ส่ง Trigger ไปบอกผู้ใช้งานในระบบ ให้ทำการโหลดเมนูใหม่
 
 | ตัวแปร | ค่า |
 | ------------- |-------------|
