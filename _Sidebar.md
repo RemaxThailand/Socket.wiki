@@ -1,9 +1,9 @@
 Socket API
 =================
 
-  * [ภาพรวมระบบ](#gh-md-toc)
-  * [การใช้งานระบบ](./การใช้งานระบบ)
-  * **ตัวแปรหลักในระบบ**
+  * [ภาพรวม](#gh-md-toc)
+  * [การใช้งาน](./การใช้งานระบบ)
+  * **ตัวแปรหลัก**
     - [x] [Memory](./ตัวแปรหลักในระบบ-:-Memory) ![](https://src.remaxthailand.co.th/img/web/icon/update.gif)
     - [ ] [Node.js](./NodeJsParameter)
   * **API**
