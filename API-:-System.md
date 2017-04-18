@@ -1,8 +1,8 @@
 Action
 =================
 
-  * [**translate**](#translate) : แปลภาษาจาก Google Translate
-  * [**i18nUpdate**](#i18nupdate) : แปลภาษาจาก Google Translate แล้วเก็บข้อมูลลงในระบบ
+  * [**translate**](#translate) : แปลภาษาจาก Google Translate (ไม่เก็บข้อมูล)
+  * [**i18nUpdate**](#i18nupdate) : แปลภาษาจาก Google Translate (เก็บข้อมูลลงในระบบ)
   * [**i18nData**](#i18ndata) : ข้อมูลภาษาที่ใช้ในระบบทั้งหมด
   * [**i18nMessage**](#i18nmessage) : แปลข้อความในภาษาที่ใช้ในระบบ
   * [**mainMenu**](#mainmenu) : mainMenu
@@ -22,7 +22,7 @@ File ที่เกี่ยวข้อง
 
 **translate**
 ======
-แปลภาษาจาก Google Translate
+แปลภาษาจาก Google Translate (ไม่เก็บข้อมูล)
 
 | Required Field | รายละเอียด |
 | ------------- |-------------|
@@ -62,8 +62,7 @@ socket.emit('api', {
 
 **i18nUpdate**
 ======
-แปลภาษาจาก Google Translate แล้วเก็บข้อมูลลงในระบบ
-
+แปลภาษาจาก Google Translate (เก็บข้อมูลลงในระบบ)
 
 | Required Field | รายละเอียด |
 | ------------- |-------------|
@@ -83,7 +82,7 @@ socket.emit('api', {
 ```
 
 ### ค่าที่ส่งกลับ
-* [**api-system-i18nUpdate**](#translate)
+* [**api-system-i18nUpdate**](#i18nupdate)
 
 | ตัวแปร | ค่า |
 | ------------- |-------------|
@@ -180,7 +179,7 @@ socket.emit('api', {
 ```
 
 ### ค่าที่ส่งกลับ
-* [**api-system-i18nMessage**](#i18nMessage)
+* [**api-system-i18nMessage**](#i18nmessage)
 
 | ตัวแปร | ค่า |
 | ------------- |-------------|
