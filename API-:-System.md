@@ -8,10 +8,10 @@ Action
   * [**screenGroup**](#screengroup) : ข้อมูลกลุ่มของเมนูหลักในระบบ
   * [**screenGroupUpdate**](#screengroupupdate) : screenGroupUpdate
   * [**screenGroupDelete**](#screengroupdelete) : ลบข้อมูลกลุ่มของเมนูหลักในระบบ
-  * [**mainMenu**](#mainmenu) : ข้อมูลเมนูหลักของระบบ
-  * [**screen**](#screen) : ข้อมูลเมนูในระบบ
+  * [**mainScreen**](#mainscreen) : ข้อมูลเมนูหลักของระบบ
+  * [**screen**](#screen) : ข้อมูลเมนูย่อยในระบบ
   * [**screenUpdate**](#screenupdate) : screenUpdate
-  * [**screenDelete**](#screendelete) : ลบข้อมูลเมนูในระบบ
+  * [**screenDelete**](#screendelete) : ลบข้อมูลเมนูย่อยในระบบ
   * [**reload**](#reload) : reload
 
 File ที่เกี่ยวข้อง
@@ -280,7 +280,7 @@ socket.emit('api', {
 
 ***
 
-**mainMenu**
+**mainScreen**
 ======
 ข้อมูลเมนูหลักของระบบ
 
@@ -290,13 +290,13 @@ _ตัวอย่าง_
 ```javascript
 socket.emit('api', {
 	module: 'system'
-	, action: 'mainMenu'
+	, action: 'mainScreen'
 	, token: 'ABC123'
 });
 ```
 
 ### ค่าที่ส่งกลับ
-* [**api-system-mainMenu**](#mainmenu)
+* [**api-system-mainScreen**](#mainscreen)
 
 | ตัวแปร | ค่า |
 | ------------- |-------------|
@@ -329,7 +329,7 @@ socket.emit('api', {
 
 **screen**
 ======
-ข้อมูลเมนูในระบบ
+ข้อมูลเมนูย่อยในระบบ
 
 **Required Field** : [token](./API-%3A-Member/#user-content-token)
 
@@ -386,7 +386,7 @@ screenUpdate
 
 **screenDelete**
 ======
-ลบข้อมูลเมนูในระบบ
+ลบข้อมูลเมนูย่อยในระบบ
 
 | Required Field | รายละเอียด |
 | ------------- |-------------|
