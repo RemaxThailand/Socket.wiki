@@ -3,7 +3,7 @@ Socket API
 
   * **ตัวอย่างวิธีการใช้งาน**
     - [x] [JavaScript](./วิธีการใช้งาน-:-JavaScript)
-    - [ ] [Node.js](./วิธีการใช้งาน-:-Node.js)
+    - [x] [Node.js](./วิธีการใช้งาน-:-Node.js)
     - [ ] [C#](./วิธีการใช้งาน-:-C%23)
   * **ตัวแปรหลัก**
     - [x] [Memory](./ตัวแปรหลักในระบบ-:-Memory) ![](https://src.remaxthailand.co.th/img/web/icon/update.gif)
