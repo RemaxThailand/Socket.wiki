@@ -60,6 +60,47 @@ socket.emit('api', {
 
 ***
 
+**i18nUpdate**
+======
+แปลภาษาจาก Google Translate แล้วเก็บข้อมูลลงในระบบ
+
+
+| Required Field | รายละเอียด |
+| ------------- |-------------|
+| [**token**](./API-%3A-Member/#user-content-token) | [Token](./API-%3A-Member/#user-content-token) ที่ได้จากการ [Login](./API-%3A-Member/#login) |
+| **message** | ข้อความที่จะแปล |
+| **from** | ภาษาต้นทางที่จะแปล |
+
+_ตัวอย่าง_
+```javascript
+socket.emit('api', {
+	module: 'system'
+	, action: 'i18nUpdate'
+	, token: 'ABC123'
+	, from: 'en'
+	, message: 'Hello'
+});
+```
+
+### ค่าที่ส่งกลับ
+* [**api-system-i18nUpdate**](#translate)
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **success** | true, false |
+| **result** | &darr;&darr;&darr; |
+<pre>
+{
+  en: 'Hello',
+  lo: 'ສະບາຍດີ',
+  th: 'สวัสดี',
+  'zh-CN': '你好',
+  ja: 'こんにちは'
+}
+</pre>
+
+***
+
 **i18nData**
 ======
 ข้อมูลภาษาที่ใช้ในระบบทั้งหมด
@@ -154,29 +195,6 @@ socket.emit('api', {
   'zh-CN':'用户名'
 }
 </pre>
-
-***
-
-**i18nUpdate**
-======
-แปลภาษาจาก Google Translate แล้วเก็บข้อมูลลงในระบบ
-
-| Required Field | รายละเอียด |
-| ------------- |-------------|
-| [**token**](./API-%3A-Member/#user-content-token) | [Token](./API-%3A-Member/#user-content-token) ที่ได้จากการ [Login](./API-%3A-Member/#login) |
-| **message** | ข้อความที่จะแปล |
-| **from** | ภาษาต้นทางที่จะแปล เช่น en |
-| **to** | ภาษาที่จะแปล  |
-
-_ตัวอย่าง_
-```javascript
-socket.emit('api', {
-	module: 'system'
-	, action: 'i18nMessage'
-	, token: 'ABC123'
-	, key: 'Username'
-});
-````
 
 ***
 
