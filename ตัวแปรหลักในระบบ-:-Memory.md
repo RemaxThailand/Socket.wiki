@@ -127,13 +127,13 @@ _ตัวอย่างข้อมูล_
 {
   'S1-member-basicInfo':{
     allow:true,
-    callCount:'34',
-    callDate:    Wed Apr 19 2017 15:05:00    GMT+0700 (ICT)
+    callCount:34,
+    callDate:'2017-04-19 08:05'
   },
   'S1-member-login':{
     allow:true,
-    callCount:'42',
-    callDate:    Mon Apr 17 2017 23:07:00    GMT+0700 (ICT)
+    callCount:42,
+    callDate:'2017-04-17 16:07'
   },
   ...
 }
