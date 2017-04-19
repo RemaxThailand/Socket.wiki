@@ -9,6 +9,7 @@ Socket API
   * **ตัวแปรหลัก**
     * [Memory](./ตัวแปรหลักในระบบ-:-Memory)
     * [Node.js](./ตัวแปรหลักในระบบ-:-Node.js)
+  * [Utilities](./Util)
   * **API**
     * [Member](./API-:-Member)
     - [ ] [Product](./API-:-Product)
