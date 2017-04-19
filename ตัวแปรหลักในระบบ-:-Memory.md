@@ -141,6 +141,57 @@ File ที่เกี่ยวข้อง
 ======
 ภาษาที่ใช้ในระบบ
 
+_ตัวอย่างข้อมูล_
+<pre>
+{
+  s1:{
+    en:{
+      Success:'Success',
+      Username:'Username',
+      Yes:'Yes',
+    },
+    ja:{
+      Success:'成功',
+      Username:'ユーザー名',
+      Yes:'はい',
+    },
+    lo:{
+      Success:'​ສໍາ​ເລັດ',
+      Username:'ຊື່ຜູ້ໃຊ້',
+      Yes:'ແມ່ນ',
+    },
+    th:{
+      Success:'สำเร็จ',
+      Username:'ชื่อผู้ใช้',
+      'Username not found':'ไม่พบชื่อผู้ใช้',
+      Yes:'ใช่',
+    },
+    'zh-CN':{
+      Success:'成功',
+      Username:'用户名',
+      Yes:'是',
+    }
+  },
+  s2:{
+    en:{
+      Hello:'Hello'
+    },
+    ja:{
+      Hello:'こんにちは'
+    },
+    lo:{
+      Hello:'ສະບາຍດີ'
+    },
+    th:{
+      Hello:'สวัสดี'
+    },
+    'zh-CN':{
+      Hello:'你好'
+    }
+  }
+}
+</pre>
+
 File ที่เกี่ยวข้อง
 ---
 * [objects/initial.js](../blob/master/objects/initial.js) (exports.loadi18nData)
