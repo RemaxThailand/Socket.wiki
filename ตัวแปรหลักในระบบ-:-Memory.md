@@ -198,6 +198,46 @@ File ที่เกี่ยวข้อง
 ======
 สิทธิ์การใช้งานเมนูต่างๆ
 
+_ตัวอย่างข้อมูล_
+<pre>
+{
+
+  "system1":{
+    "screenGroup1":{
+      "product":{
+        "parent":"",
+        "guest":{ "insert":false, "update":false, "delete":false },
+        "member":{ "insert":true, "update":true, "delete":true },
+	...
+      },
+      "profile":{
+        "parent":"",
+        "guest":{ "insert":false, "update":false, "delete":false },
+        "member":{ "insert":true, "update":true, "delete":true },
+	...
+      },
+      ...
+    },
+
+    "screenGroup2":{
+      "member":{
+        "parent":"system-management",
+        "developer":{ "insert":false, "update":false, "delete":false },
+	...
+      },
+      "screen":{
+        "parent":"system-management",
+        "developer":{ "insert":true, "update":true, "delete":true },
+	...
+      }
+    },
+    ...
+
+  },
+  ...
+}
+</pre>
+
 File ที่เกี่ยวข้อง
 ---
 * [objects/initial.js](../blob/master/objects/initial.js) (exports.loadScreenMappingData)
