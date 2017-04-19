@@ -201,38 +201,43 @@ File ที่เกี่ยวข้อง
 _ตัวอย่างข้อมูล_
 <pre>
 {
-
   "system1":{
-    "screenGroup1":{
-      "product":{
-        "parent":"",
-        "guest":{ "insert":false, "update":false, "delete":false },
-        "member":{ "insert":true, "update":true, "delete":true },
-	...
-      },
-      "profile":{
-        "parent":"",
-        "guest":{ "insert":false, "update":false, "delete":false },
-        "member":{ "insert":true, "update":true, "delete":true },
-	...
-      },
+    "dashboard":{
+      "parent":"",
+      "group":"screenGroup1",
+      "guest":{ "insert":false, "update":false, "delete":false },
+      "member":{ "insert":true, "update":true, "delete":true },
       ...
     },
-
-    "screenGroup2":{
-      "member":{
-        "parent":"system-management",
-        "developer":{ "insert":false, "update":false, "delete":false },
-	...
-      },
-      "screen":{
-        "parent":"system-management",
-        "developer":{ "insert":true, "update":true, "delete":true },
-	...
-      }
+    "product":{
+      "parent":"",
+      "group":"screenGroup1",
+      "guest":{ "insert":false, "update":false, "delete":false },
+      "member":{ "insert":false, "update":false, "delete":false },
+    },
+    "manage":{
+      "parent":"",
+      "group":"screenGroup2",
+      "dev":{ "insert":false, "update":false, "delete":false },
+      ...
+    },
+    "admin-member":{
+      "parent":"manage",
+      "group":"screenGroup2",
+      "dev":{ "insert":false, "update":false, "delete":false },
+      ...
+    },
+    "admin-screen":{
+      "parent":"manage",
+      "group":"screenGroup2",
+      "dev":{ "insert":true, "update":true, "delete":true },
+      ...
     },
     ...
+  },
 
+  "system2": {
+    ...
   },
   ...
 }
