@@ -126,7 +126,7 @@ _ตัวอย่างข้อมูล_
 <pre>
 {
   'S1-member-basicInfo':{
-    allow:true,
+    allow:false,
     callCount:34,
     callDate:'2017-04-19 08:05'
   },
