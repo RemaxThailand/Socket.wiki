@@ -144,7 +144,7 @@ File ที่เกี่ยวข้อง
 _ตัวอย่างข้อมูล_
 <pre>
 {
-  s1:{
+  system1:{
     en:{
       Success:'Success',
       Username:'Username',
@@ -163,7 +163,6 @@ _ตัวอย่างข้อมูล_
     th:{
       Success:'สำเร็จ',
       Username:'ชื่อผู้ใช้',
-      'Username not found':'ไม่พบชื่อผู้ใช้',
       Yes:'ใช่',
     },
     'zh-CN':{
@@ -172,7 +171,7 @@ _ตัวอย่างข้อมูล_
       Yes:'是',
     }
   },
-  s2:{
+  system2:{
     en:{
       Hello:'Hello'
     },
