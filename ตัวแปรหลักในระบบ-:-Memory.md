@@ -90,12 +90,11 @@ _ตัวอย่างข้อมูล_
 
 <pre>
 origin:{
-  'https://www.allowed-website.com':{
-    id:'a1'
-  },
+  'https://www.allowed-website.com':'a1',
   ...
 }
 </pre>
+_จากตัวอย่าง ค่า **a1** คือ id ของระบบ_
 
 key
 ----
@@ -104,13 +103,11 @@ key
 _ตัวอย่างข้อมูล_
 <pre>
 key:{
-  'AABBCC':{
-    id:'a1'
-  },
+  'AABBCC':'a1',
   ...
 }
 </pre>
-
+_จากตัวอย่าง ค่า **a1** คือ id ของระบบ_
 
 File ที่เกี่ยวข้อง
 ---
