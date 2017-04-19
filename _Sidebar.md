@@ -1,7 +1,7 @@
 Socket API
 =================
 
-  * [**การสั่ง Start Server**](./การสั่ง-Start-Server)
+  * [การสั่ง Start Server](./การสั่ง-Start-Server)
   * **ตัวอย่างวิธีการใช้งาน**
     * [JavaScript](./วิธีการใช้งาน-:-JavaScript)
     * [Node.js](./วิธีการใช้งาน-:-Node.js)
