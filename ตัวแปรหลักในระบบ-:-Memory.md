@@ -125,16 +125,8 @@ File ที่เกี่ยวข้อง
 _ตัวอย่างข้อมูล_
 <pre>
 {
-  'S1-member-basicInfo':{
-    allow:false,
-    callCount:34,
-    callDate:'2017-04-19 08:05'
-  },
-  'S1-member-login':{
-    allow:true,
-    callCount:42,
-    callDate:'2017-04-17 16:07'
-  },
+  'W0001-member-basicInfo':false,
+  'W0001-member-login':true,
   ...
 }
 </pre>
