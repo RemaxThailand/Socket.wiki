@@ -6,7 +6,7 @@
   * [system](#system) : ข้อมูลระบบต่างๆ ที่เรียกใช้งาน API
   * [systemAccess](#systemaccess) : ข้อมูลการอนุญาตให้เรียกใช้งาน Module ต่างๆ ในระบบ
   * [i18n](#i18n) : ภาษาที่ใช้ในระบบ
-  * [screenMapping](#screenmapping) : สิทธิ์การใช้งานเมนูต่างๆ
+  * [screen](#screen) : สิทธิ์การใช้งานเมนูต่างๆ
 
 
 **member**
@@ -214,7 +214,7 @@ File ที่เกี่ยวข้อง
 
 ***
 
-**screenMapping**
+**screen**
 ======
 สิทธิ์การใช้งานเมนูต่างๆ
 
