@@ -102,7 +102,6 @@ key
 การอนุญาตเข้าสู่ระบบโดยตรวจสอบจาก API Key
 
 _ตัวอย่างข้อมูล_
-
 <pre>
 key:{
   'AABBCC':{
@@ -122,6 +121,23 @@ File ที่เกี่ยวข้อง
 **systemAccess**
 ======
 ข้อมูลการอนุญาตให้เรียกใช้งาน Module ต่างๆ ในระบบ
+
+_ตัวอย่างข้อมูล_
+<pre>
+{
+  'S1-member-basicInfo':{
+    allow:true,
+    callCount:'34',
+    callDate:    Wed Apr 19 2017 15:05:00    GMT+0700 (ICT)
+  },
+  'S1-member-login':{
+    allow:true,
+    callCount:'42',
+    callDate:    Mon Apr 17 2017 23:07:00    GMT+0700 (ICT)
+  },
+  ...
+}
+</pre>
 
 File ที่เกี่ยวข้อง
 ---
