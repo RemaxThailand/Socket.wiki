@@ -3,6 +3,9 @@
 
   * [member](#member) : ข้อมูลผู้ใช้งานในระบบ
   * [system](#system) : ข้อมูลระบบต่างๆ ที่เรียกใช้งาน API
+  * [systemAccess](#systemaccess) : ข้อมูลการอนุญาตให้เรียกใช้งาน Module ต่างๆ ในระบบ
+  * [i18n](#i18n) : ภาษาที่ใช้ในระบบ
+  * [screenMapping](#screenmapping) : สิทธิ์การใช้งานเมนูต่างๆ
 
 
 **member**
@@ -59,7 +62,7 @@ username:{
 
 File ที่เกี่ยวข้อง
 ---
-* [objects/initial.js](../blob/master/objects/initial.js) (exports.loadMember)
+* [objects/initial.js](../blob/master/objects/initial.js) (exports.loadMemberData)
 
 ***
 
@@ -112,6 +115,34 @@ key:{
 
 File ที่เกี่ยวข้อง
 ---
-* [objects/initial.js](../blob/master/objects/initial.js) (exports.loadSystem)
+* [objects/initial.js](../blob/master/objects/initial.js) (exports.loadSystemData)
 
 ***
+
+**systemAccess**
+======
+ข้อมูลการอนุญาตให้เรียกใช้งาน Module ต่างๆ ในระบบ
+
+File ที่เกี่ยวข้อง
+---
+* [objects/initial.js](../blob/master/objects/initial.js) (exports.loadSystemAccessData)
+
+***
+
+**i18n**
+======
+ภาษาที่ใช้ในระบบ
+
+File ที่เกี่ยวข้อง
+---
+* [objects/initial.js](../blob/master/objects/initial.js) (exports.loadi18nData)
+
+***
+
+**screenMapping**
+======
+สิทธิ์การใช้งานเมนูต่างๆ
+
+File ที่เกี่ยวข้อง
+---
+* [objects/initial.js](../blob/master/objects/initial.js) (exports.loadScreenMappingData)
