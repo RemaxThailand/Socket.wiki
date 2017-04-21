@@ -241,13 +241,13 @@ _ตัวอย่างข้อมูล_
       "dev":{ "insert":false, "update":false, "delete":false },
       ...
     },
-    "admin-member":{
+    "manage-member":{
       "parent":"manage",
       "group":"screenGroup2",
       "dev":{ "insert":false, "update":false, "delete":false },
       ...
     },
-    "admin-screen":{
+    "manage-screen":{
       "parent":"manage",
       "group":"screenGroup2",
       "dev":{ "insert":true, "update":true, "delete":true },
