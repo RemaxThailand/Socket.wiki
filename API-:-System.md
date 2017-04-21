@@ -516,6 +516,77 @@ socket.emit('api', {
 =====
 ข้อมูลสิทธิ์การเข้าใช้งานหน้าจอต่างๆ
 
+**Required Field** : [token](./API-%3A-Member/#user-content-token)
+
+_ตัวอย่าง_
+```javascript
+socket.emit('api', {
+	module: 'system'
+	, action: 'memberScreen'
+	, token: 'ABC123'
+});
+```
+
+### ค่าที่ส่งกลับ
+* [**api-system-memberScreen**](#memberscreen)
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **success** | true, false |
+| **result** | &darr;&darr;&darr; |
+<pre>
+{
+  "dashboard":{
+    "parent":"",
+    "group":"screenGroup1",
+    "guest":{ "insert":false, "update":false, "delete":false },
+    "member":{ "insert":true, "update":true, "delete":true },
+    ...
+  },
+  "product":{
+    "parent":"",
+    "group":"screenGroup1",
+    "guest":{ "insert":false, "update":false, "delete":false },
+    "member":{ "insert":false, "update":false, "delete":false },
+  },
+  "manage":{
+    "parent":"",
+    "group":"screenGroup2",
+    "dev":{ "insert":false, "update":false, "delete":false },
+    ...
+  },
+  "manage-member":{
+    "parent":"manage",
+    "group":"screenGroup2",
+    "dev":{ "insert":false, "update":false, "delete":false },
+    ...
+  },
+  "manage-screen":{
+    "parent":"manage",
+    "group":"screenGroup2",
+    "dev":{ "insert":true, "update":true, "delete":true },
+    ...
+  },
+  ...
+}
+</pre>
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **result** | &darr;&darr;&darr; |
+<pre>
+[
+  {
+    "id":"member",
+    "name":"สมาชิกทั่วไป"
+  },
+  {
+    "id":"guest",
+    "name":"ผู้เยี่ยมชม"
+  },
+  ...
+]
+</pre>
+
 ***
 
 **memberScreenUpdate**
