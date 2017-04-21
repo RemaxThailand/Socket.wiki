@@ -572,7 +572,7 @@ socket.emit('api', {
 </pre>
 | ตัวแปร | ค่า |
 | ------------- |-------------|
-| **result** | &darr;&darr;&darr; |
+| **memberType** | &darr;&darr;&darr; |
 <pre>
 [
   {
@@ -592,6 +592,13 @@ socket.emit('api', {
 **memberScreenUpdate**
 =====
 เพิ่มหรือแก้ไขข้อมูลสิทธิ์การเข้าใช้งานหน้าจอต่างๆ
+
+| Required Field | รายละเอียด |
+| ------------- |-------------|
+| [**token**](./API-%3A-Member/#user-content-token) | [Token](./API-%3A-Member/#user-content-token) ที่ได้จากการ [Login](./API-%3A-Member/#login) |
+| **screen** | รหัสหน้าจอ |
+| **member** | รหัสประเภทสมาชิก |
+| **permission** | สิทธิ์การใช้งาน 4 หลัก (VIUD) เช่น 1000 คือ V(ดู)=1,I(เพิ่ม)=0,U(แก้ไข)=0,D(ลบ)=0 |
 
 ***
 
