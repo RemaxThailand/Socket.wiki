@@ -613,7 +613,7 @@ socket.emit('api', {
 ```
 
 ### ค่าที่ส่งกลับ
-* [**api-system-memberScreen**](#memberscreen)
+* [**api-system-memberScreenUpdate**](#memberscreenupdate)
 
 | ตัวแปร | ค่า |
 | ------------- |-------------|
