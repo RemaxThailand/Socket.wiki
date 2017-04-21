@@ -598,7 +598,28 @@ socket.emit('api', {
 | [**token**](./API-%3A-Member/#user-content-token) | [Token](./API-%3A-Member/#user-content-token) ที่ได้จากการ [Login](./API-%3A-Member/#login) |
 | **screen** | รหัสหน้าจอ |
 | **member** | รหัสประเภทสมาชิก |
-| **permission** | สิทธิ์การใช้งาน 4 หลัก (VIUD) เช่น 1000 คือ V(ดู)=1,I(เพิ่ม)=0,U(แก้ไข)=0,D(ลบ)=0 |
+| **permission** | สิทธิ์การใช้งาน 4 หลัก (**VIUD**)<br />เช่น 1000 คือ **V**(ดู)=1, **I**(เพิ่ม)=0, **U**(แก้ไข)=0, **D**(ลบ)=0 |
+
+_ตัวอย่าง_
+```javascript
+socket.emit('api', {
+	module: 'system'
+	, action: 'memberScreenUpdate'
+	, token: 'ABC123'
+	, screen: 'dashboard'
+	, member: 'guest'
+	, permission: '1010'
+});
+```
+
+### ค่าที่ส่งกลับ
+* [**api-system-memberScreen**](#memberscreen)
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **success** | true, false |
+| **screen** | รหัสหน้าจอที่ทำการแก้ไข |
+| **member** | รหัสประเภทสมาชิกที่ทำการแก้ไข |
 
 ***
 
