@@ -12,54 +12,47 @@
 
 **member**
 ======
-id
-----
-ข้อมูลหลักของผู้ใช้งานในระบบ
+ข้อมูลของผู้ใช้งานในระบบ
 
 _ตัวอย่างข้อมูล_
 
 <pre>
-id:{
-  'm1':{
-    id:'m1',
-    firstname:'ชื่อจริง',
-    lastname:'นามสกุล',
-    nickname:'ชื่อเล่น',
-    gender:'0',
-    username:'rmx001',
-    email:'m1@gmail.com',
-    mobile:'0987654321',
-    memberType:'member',
-    loginCount:99,
-    loginDate:'2017-04-17 10:23:18',
-    updateDate:'2017-04-07 15:32:32',
-    registerDate:'2010-01-05 03:36:57',
-    allowMultipleLogin:false,
+{
+  company1:{
+    memberId1:{
+      allowMultipleLogin:false,
+      firstname:'ชื่อจริง',
+      lastname:'นามสกุล',
+      nickname:'ชื่อเล่น',
+      gender:0,
+      username:'rmx001',
+      email:'memberId1@gmail.com',
+      mobile:'0987654321',
+      memberType:'member',
+      loginCount:99,
+      active:true,
+      loginDate:"2017-04-27 12:59:42",
+      updateDate:"2017-04-26 17:01:49",
+      registerDate:"2014-11-05 03:36:57"
+    },
+    memberId2:{
+      ...
+    },
+    ...
+    username:{
+      rmx001:{
+        password:"1234",
+        id:"memberId1"
+      },
+      ...
+    }
+  },
+  company2:{
     ...
   },
   ...
 }
 </pre>
-
-username
-----
-ข้อมูล Username ของผู้ใช้งานในระบบ (ใช้ในขั้นตอนการ Login)
-
-_ตัวอย่างข้อมูล_
-<pre>
-username:{
-  user1:{
-    password:'1234',
-    id:'m1'
-  },
-  user2:{
-    password:'5678',
-    id:'m2'
-  },
-  ...
-}
-</pre>
-
 
 File ที่เกี่ยวข้อง
 ---
