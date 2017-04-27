@@ -5,7 +5,7 @@
   * [systemAccess](#systemaccess) : ข้อมูลการอนุญาตให้เรียกใช้งาน Module ต่างๆ ในระบบ
   * [i18n](#i18n) : ภาษาที่ใช้ในระบบ
   * [member](#member) : ข้อมูลผู้ใช้งานในระบบ
-  * [screen](#screen) : สิทธิ์การใช้งานเมนูต่างๆ แยกตามประเภทผู้ใช้งานในระบบ
+  * [memberScreenMapping](#memberscreenmapping) : สิทธิ์การใช้งานเมนูต่างๆ แยกตามประเภทผู้ใช้งานในระบบ
 
 **system**
 ======
@@ -185,7 +185,7 @@ File ที่เกี่ยวข้อง
 
 ***
 
-**screen**
+**memberScreenMapping**
 ======
 สิทธิ์การใช้งานเมนูต่างๆ
 
@@ -196,6 +196,8 @@ _ตัวอย่างข้อมูล_
 {
   "company1":{
     "memberType1":{
+      "index":0,
+      "active":true,
       "system1":{
         "screenGroup1":{
           "index":0,
