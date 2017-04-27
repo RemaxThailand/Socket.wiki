@@ -1,62 +1,11 @@
 สารบัญ
 =================
 
-  * [member](#member) : ข้อมูลผู้ใช้งานในระบบ
   * [system](#system) : ข้อมูลระบบต่างๆ ที่เรียกใช้งาน API
   * [systemAccess](#systemaccess) : ข้อมูลการอนุญาตให้เรียกใช้งาน Module ต่างๆ ในระบบ
   * [i18n](#i18n) : ภาษาที่ใช้ในระบบ
+  * [member](#member) : ข้อมูลผู้ใช้งานในระบบ
   * [screen](#screen) : สิทธิ์การใช้งานเมนูต่างๆ แยกตามประเภทผู้ใช้งานในระบบ
-
-
-**member**
-======
-ข้อมูลของผู้ใช้งานในระบบ
-
-_ตัวอย่างข้อมูล_
-
-<pre>
-{
-  company1:{
-    memberId1:{
-      allowMultipleLogin:false,
-      firstname:'ชื่อจริง',
-      lastname:'นามสกุล',
-      nickname:'ชื่อเล่น',
-      gender:0,
-      username:'rmx001',
-      email:'memberId1@gmail.com',
-      mobile:'0987654321',
-      memberType:'memberType1',
-      loginCount:99,
-      active:true,
-      loginDate:"2017-04-27 12:59:42",
-      updateDate:"2017-04-26 17:01:49",
-      registerDate:"2010-11-05 03:36:57"
-    },
-    memberId2:{
-      ...
-    },
-    ...
-    username:{
-      rmx001:{
-        password:"1234",
-        id:"memberId1"
-      },
-      ...
-    }
-  },
-  company2:{
-    ...
-  },
-  ...
-}
-</pre>
-
-File ที่เกี่ยวข้อง
----
-* [objects/initial.js](../blob/master/objects/initial.js) (exports.loadMemberData)
-
-***
 
 **system**
 ======
@@ -186,11 +135,61 @@ File ที่เกี่ยวข้อง
 
 ***
 
+**member**
+======
+ข้อมูลของผู้ใช้งานในระบบ
+
+_ตัวอย่างข้อมูล_
+
+<pre>
+{
+  company1:{
+    memberId1:{
+      allowMultipleLogin:false,
+      firstname:'ชื่อจริง',
+      lastname:'นามสกุล',
+      nickname:'ชื่อเล่น',
+      gender:0,
+      username:'rmx001',
+      email:'memberId1@gmail.com',
+      mobile:'0987654321',
+      memberType:'memberType1',
+      loginCount:99,
+      active:true,
+      loginDate:"2017-04-27 12:59:42",
+      updateDate:"2017-04-26 17:01:49",
+      registerDate:"2010-11-05 03:36:57"
+    },
+    memberId2:{
+      ...
+    },
+    ...
+    username:{
+      rmx001:{
+        password:"1234",
+        id:"memberId1"
+      },
+      ...
+    }
+  },
+  company2:{
+    ...
+  },
+  ...
+}
+</pre>
+
+File ที่เกี่ยวข้อง
+---
+* [objects/initial.js](../blob/master/objects/initial.js) (exports.loadMemberData)
+
+***
+
 **screen**
 ======
 สิทธิ์การใช้งานเมนูต่างๆ
 
-![](https://src.remaxthailand.co.th/img/web/wiki/socket/TreeScreen.png)
+![](https://src.remaxthailand.co.th/img/web/wiki/socket/memberScreen.png)
 
 _ตัวอย่างข้อมูล_
 <pre>
