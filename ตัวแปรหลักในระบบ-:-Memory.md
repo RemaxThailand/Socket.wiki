@@ -246,31 +246,15 @@ File ที่เกี่ยวข้อง
 ======
 สิทธิ์การใช้งานเมนูต่างๆ
 
-![](https://src.remaxthailand.co.th/img/web/wiki/socket/screenTree.png)
+![](https://src.remaxthailand.co.th/img/web/wiki/socket/screen.png)
 
 _ตัวอย่างข้อมูล_
 <pre>
 {
   "company1":{
-    "system1":{
-      "memberType1":{
+    "memberType1":{
+      "system1":{
         "screenGroup1":{
-          "index":0,
-          "child":{
-            "mainScreen1":{
-              "insert":false,
-              "update":false,
-              "delete":false,
-              "index":0,
-              "child":{
-              }
-            },
-	    ...
-          }
-        }
-      },
-      "memberType2":{
-        "screenGroup2":{
           "index":0,
           "child":{
             "mainScreen1":{
@@ -281,7 +265,7 @@ _ตัวอย่างข้อมูล_
               "child":{
               }
             },
-            "mainScreen2":{
+            "mainScreen1":{
               "insert":false,
               "update":false,
               "delete":false,
@@ -292,17 +276,35 @@ _ตัวอย่างข้อมูล_
                   "update":true,
                   "delete":true,
                   "index":10
-                },
+                }
+                "screen2":{
+		  ...
+		},
 		...
               }
             },
+	    "mainScreen3":{
+	      ...
+	    },
 	    ...
           }
         },
+        "screenGroup2":{
+	  ...
+	},
 	...
+      },
+      "system2":{
+        ...
       },
       ...
     },
+    "memberType2":{
+      ...
+    },
+    ...
+  },
+  "company2":{
     ...
   },
   ...
