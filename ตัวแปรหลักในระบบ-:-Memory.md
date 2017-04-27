@@ -246,6 +246,8 @@ File ที่เกี่ยวข้อง
 ======
 สิทธิ์การใช้งานเมนูต่างๆ
 
+![](https://src.remaxthailand.co.th/img/web/wiki/socket/screen.png)
+
 _ตัวอย่างข้อมูล_
 <pre>
 {
