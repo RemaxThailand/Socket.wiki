@@ -225,32 +225,32 @@ _ตัวอย่างข้อมูล_
     "dashboard":{
       "parent":"",
       "group":"screenGroup1",
-      "guest":{ "insert":false, "update":false, "delete":false },
-      "member":{ "insert":true, "update":true, "delete":true },
+      "guest":{ "insert":false, "update":false, "delete":false, index: 0 },
+      "member":{ "insert":true, "update":true, "delete":true, index: 0 },
       ...
     },
     "product":{
       "parent":"",
       "group":"screenGroup1",
-      "guest":{ "insert":false, "update":false, "delete":false },
-      "member":{ "insert":false, "update":false, "delete":false },
+      "guest":{ "insert":false, "update":false, "delete":false, index: 1 },
+      "member":{ "insert":false, "update":false, "delete":false, index: 1 },
     },
     "manage":{
       "parent":"",
       "group":"screenGroup2",
-      "dev":{ "insert":false, "update":false, "delete":false },
+      "dev":{ "insert":false, "update":false, "delete":false, index: 2 },
       ...
     },
     "manage-member":{
       "parent":"manage",
       "group":"screenGroup2",
-      "dev":{ "insert":false, "update":false, "delete":false },
+      "dev":{ "insert":false, "update":false, "delete":false, index: 3 },
       ...
     },
     "manage-screen":{
       "parent":"manage",
       "group":"screenGroup2",
-      "dev":{ "insert":true, "update":true, "delete":true },
+      "dev":{ "insert":true, "update":true, "delete":true, index: 4 },
       ...
     },
     ...
