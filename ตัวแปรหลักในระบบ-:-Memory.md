@@ -114,11 +114,10 @@ _ตัวอย่างข้อมูล_
   ...
 ]
 </pre>
-_จากตัวอย่าง ตัวเลข คือ ลำดับความสำคัญ_
 
 File ที่เกี่ยวข้อง
 ---
-* [objects/initial.js](../blob/master/objects/member.js) (exports.loadScreen
+* [objects/member.js](../blob/master/objects/member.js) (exports.loadScreen
 )
 ***
 
