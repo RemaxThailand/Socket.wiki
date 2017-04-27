@@ -3,6 +3,7 @@
 
   * [member](#member) : ข้อมูลผู้ใช้งานในระบบ
   * [memberType](#membertype) : ข้อมูลประเภทผู้ใช้งานในระบบ
+  * [memberScreen](#memberscreen) : ข้อมูลเมนูการใช้งานแยกตามประเภทผู้ใช้งานในระบบ
   * [system](#system) : ข้อมูลระบบต่างๆ ที่เรียกใช้งาน API
   * [systemAccess](#systemaccess) : ข้อมูลการอนุญาตให้เรียกใช้งาน Module ต่างๆ ในระบบ
   * [i18n](#i18n) : ภาษาที่ใช้ในระบบ
@@ -84,6 +85,27 @@ _จากตัวอย่าง ตัวเลข คือ ลำดับ�
 File ที่เกี่ยวข้อง
 ---
 * [objects/initial.js](../blob/master/objects/initial.js) (exports.loadScreenMappingData
+)
+***
+
+**memberScreen**
+=====
+ข้อมูลเมนูการใช้งานแยกตามประเภทผู้ใช้งานในระบบ
+
+_ตัวอย่างข้อมูล_
+<pre>
+{
+  "dev":9,
+  "member":1,
+  "guest":0,
+  ...
+}
+</pre>
+_จากตัวอย่าง ตัวเลข คือ ลำดับความสำคัญ_
+
+File ที่เกี่ยวข้อง
+---
+* [objects/initial.js](../blob/master/objects/member.js) (exports.loadScreen
 )
 ***
 
