@@ -251,42 +251,58 @@ File ที่เกี่ยวข้อง
 _ตัวอย่างข้อมูล_
 <pre>
 {
-  "system1":{
-    "dashboard":{
-      "parent":"",
-      "group":"screenGroup1",
-      "guest":{ "insert":false, "update":false, "delete":false, index: 0 },
-      "member":{ "insert":true, "update":true, "delete":true, index: 0 },
+  "company1":{
+    "system1":{
+      "memberType1":{
+        "screenGroup1":{
+          "index":0,
+          "child":{
+            "mainScreen1":{
+              "insert":false,
+              "update":false,
+              "delete":false,
+              "index":0,
+              "child":{
+              }
+            },
+	    ...
+          }
+        }
+      },
+      "memberType2":{
+        "screenGroup2":{
+          "index":0,
+          "child":{
+            "mainScreen1":{
+              "insert":true,
+              "update":true,
+              "delete":true,
+              "index":0,
+              "child":{
+              }
+            },
+            "mainScreen2":{
+              "insert":false,
+              "update":false,
+              "delete":false,
+              "index":5,
+              "child":{
+                "screen1":{
+                  "insert":true,
+                  "update":true,
+                  "delete":true,
+                  "index":10
+                },
+		...
+              }
+            },
+	    ...
+          }
+        },
+	...
+      },
       ...
     },
-    "product":{
-      "parent":"",
-      "group":"screenGroup1",
-      "guest":{ "insert":false, "update":false, "delete":false, index: 1 },
-      "member":{ "insert":false, "update":false, "delete":false, index: 1 },
-    },
-    "manage":{
-      "parent":"",
-      "group":"screenGroup2",
-      "dev":{ "insert":false, "update":false, "delete":false, index: 2 },
-      ...
-    },
-    "manage-member":{
-      "parent":"manage",
-      "group":"screenGroup2",
-      "dev":{ "insert":false, "update":false, "delete":false, index: 3 },
-      ...
-    },
-    "manage-screen":{
-      "parent":"manage",
-      "group":"screenGroup2",
-      "dev":{ "insert":true, "update":true, "delete":true, index: 4 },
-      ...
-    },
-    ...
-  },
-
-  "system2": {
     ...
   },
   ...
