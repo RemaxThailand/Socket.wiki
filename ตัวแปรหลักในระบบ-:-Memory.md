@@ -94,12 +94,25 @@ File ที่เกี่ยวข้อง
 
 _ตัวอย่างข้อมูล_
 <pre>
-{
-  "dev":9,
-  "member":1,
-  "guest":0,
+[
+  {
+    "screenGroup":"screenGroup1",
+    "screen":"dashboard",
+    "link":"/dashboard",
+    "parent":"",
+    "icon":"dashboard",
+    "index":0
+  },
+  {
+    "screenGroup":"screenGroup1",
+    "screen":"product",
+    "link":"/product",
+    "parent":"",
+    "icon":"cubes",
+    "index":1
+  },
   ...
-}
+]
 </pre>
 _จากตัวอย่าง ตัวเลข คือ ลำดับความสำคัญ_
 
