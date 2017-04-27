@@ -132,7 +132,8 @@ _ตัวอย่างข้อมูล_
 a1:{
   secretKey:'abc123',
   name:'System Name',
-  description:'System Description'
+  description:'System Description',
+  company:'company1'
 }
 </pre>
 
