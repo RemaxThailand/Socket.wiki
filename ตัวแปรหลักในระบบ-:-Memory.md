@@ -207,14 +207,18 @@ _ตัวอย่างข้อมูล_
               "update":true,
               "delete":true,
               "index":0,
+              "link":'/link',
+              "icon":'checked',
               "child":{
               }
             },
-            "mainScreen1":{
+            "mainScreen2":{
               "insert":false,
               "update":false,
               "delete":false,
               "index":5,
+              "link":'/link',
+              "icon":'checked',
               "child":{
                 "screen1":{
                   "insert":true,
