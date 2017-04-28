@@ -5,7 +5,7 @@
   * [systemAccess](#systemaccess) : ข้อมูลการอนุญาตให้เรียกใช้งาน Module ต่างๆ ในระบบ
   * [i18n](#i18n) : ภาษาที่ใช้ในระบบ
   * [member](#member) : ข้อมูลผู้ใช้งานในระบบ
-  * [memberScreenMapping](#memberscreenmapping) : สิทธิ์การใช้งานเมนูต่างๆ แยกตามประเภทผู้ใช้งานในระบบ
+  * [screen](#screen) : สิทธิ์การใช้งานเมนูต่างๆ แยกตามประเภทผู้ใช้งานในระบบ
 
 **system**
 ======
@@ -185,9 +185,9 @@ File ที่เกี่ยวข้อง
 
 ***
 
-**memberScreenMapping**
+**screen**
 ======
-สิทธิ์การใช้งานเมนูต่างๆ
+สิทธิ์การใช้งานเมนูต่างๆ แยกตามประเภทผู้ใช้งานในระบบ
 
 ![](https://src.remaxthailand.co.th/img/web/wiki/socket/memberScreen.png)
 
