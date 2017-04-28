@@ -3,6 +3,7 @@
 
   * [system](#system) : ข้อมูลระบบต่างๆ ที่เรียกใช้งาน API
   * [systemAccess](#systemaccess) : ข้อมูลการอนุญาตให้เรียกใช้งาน Module ต่างๆ ในระบบ
+  * [company](#company) : ข้อมูลบริษัท
   * [i18n](#i18n) : ภาษาที่ใช้ในระบบ
   * [member](#member) : ข้อมูลผู้ใช้งานในระบบ
   * [screen](#screen) : สิทธิ์การใช้งานเมนูต่างๆ แยกตามประเภทผู้ใช้งานในระบบ
@@ -72,6 +73,30 @@ _ตัวอย่างข้อมูล_
 File ที่เกี่ยวข้อง
 ---
 * [objects/initial.js](../blob/master/objects/initial.js) (exports.loadSystemAccessData)
+
+***
+
+**company**
+=====
+ข้อมูลบริษัท
+
+_ตัวอย่างข้อมูล_
+<pre>
+{
+  'company1':{
+    name:'Company 1',
+    website:'https://www.company1.com',
+    ...
+  },
+  'company2':{
+    ...
+  }
+}
+</pre>
+
+File ที่เกี่ยวข้อง
+---
+* [objects/initial.js](../blob/master/objects/initial.js) (exports.loadCompanyData)
 
 ***
 
