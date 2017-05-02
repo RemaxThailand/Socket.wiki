@@ -5,14 +5,11 @@ Action
   * [**i18nUpdate**](#i18nupdate) : แปลภาษาจาก Google Translate (เก็บข้อมูลลงในระบบ)
   * [**i18nData**](#i18ndata) : ข้อมูลภาษาที่ใช้ในระบบทั้งหมด
   * [**i18nMessage**](#i18nmessage) : แปลข้อความในภาษาที่ใช้ในระบบ
-  * [**screenGroup**](#screengroup) : ข้อมูลกลุ่มของเมนูหลักในระบบ
   * [**screenGroupUpdate**](#screengroupupdate) : เพิ่มหรือแก้ไขข้อมูลกลุ่มของเมนูหลักในระบบ
   * [**screenGroupDelete**](#screengroupdelete) : ลบข้อมูลกลุ่มของเมนูหลักในระบบ
-  * [**mainScreen**](#mainscreen) : ข้อมูลเมนูหลักของระบบ
   * [**screen**](#screen) : ข้อมูลเมนูย่อยในระบบ
   * [**screenUpdate**](#screenupdate) : เพิ่มหรือแก้ไขข้อมูลเมนูย่อยในระบบ
   * [**screenDelete**](#screendelete) : ลบข้อมูลเมนูย่อยในระบบ
-  * [**memberScreen**](#memberscreen) : ข้อมูลสิทธิ์การเข้าใช้งานหน้าจอต่างๆ
   * [**memberScreenUpdate**](#memberscreenupdate) : เพิ่มหรือแก้ไขข้อมูลสิทธิ์การเข้าใช้งานหน้าจอต่างๆ
   * [**reload**](#reload) : สั่งให้ระบบทำการโหลดข้อมูลต่างๆ ในระบบใหม่อีกครั้ง
 
@@ -207,47 +204,6 @@ socket.emit('api', {
 
 ***
 
-**screenGroup**
-======
-ข้อมูลกลุ่มของเมนูหลักในระบบ
-
-**Required Field** : [token](./API-%3A-Member/#user-content-token)
-
-_ตัวอย่าง_
-```javascript
-socket.emit('api', {
-	module: 'system'
-	, action: 'screenGroup'
-	, token: 'ABC123'
-});
-```
-
-### ค่าที่ส่งกลับ
-* [**api-system-screenGroup**](#screengroup)
-
-| ตัวแปร | ค่า |
-| ------------- |-------------|
-| **success** | true, false |
-| **result** | &darr;&darr;&darr; |
-<pre>
-[
-  {
-    id:'g1',
-    name:'เมนูหลัก',
-    using:93,
-    key:'main-navigation'
-  },
-  {
-    id:'g2',
-    name:'จัดการระบบ',
-    using:3,
-    key:'system-management'
-  }
-]
-</pre>
-
-***
-
 **screenGroupUpdate**
 ======
 เพิ่มหรือแก้ไขข้อมูลกลุ่มของเมนูหลักในระบบ
@@ -317,104 +273,6 @@ socket.emit('api', {
 | ตัวแปร | ค่า |
 | ------------- |-------------|
 | **success** | true, false |
-
-***
-
-**mainScreen**
-======
-ข้อมูลเมนูหลักของระบบ
-
-**Required Field** : [token](./API-%3A-Member/#user-content-token)
-
-_ตัวอย่าง_
-```javascript
-socket.emit('api', {
-	module: 'system'
-	, action: 'mainScreen'
-	, token: 'ABC123'
-});
-```
-
-### ค่าที่ส่งกลับ
-* [**api-system-mainScreen**](#mainscreen)
-
-| ตัวแปร | ค่า |
-| ------------- |-------------|
-| **success** | true, false |
-| **result** | &darr;&darr;&darr; |
-<pre>
-[
-  {
-    id:'m1',
-    icon:'github-alt',
-    using:1,
-    name:'ลูกค้า'
-  },
-  {
-    id:'m2',
-    icon:'bar-chart-o',
-    using:19,
-    name:'รายงาน'
-  },
-  {
-    id:'m3',
-    icon:'cart-arrow-down',
-    using:4,
-    name:'การขาย'
-  }
-]
-</pre>
-
-***
-
-**screen**
-======
-ข้อมูลเมนูย่อยในระบบ
-
-**Required Field** : [token](./API-%3A-Member/#user-content-token)
-
-_ตัวอย่าง_
-```javascript
-socket.emit('api', {
-	module: 'system'
-	, action: 'screen'
-	, token: 'ABC123'
-});
-```
-
-### ค่าที่ส่งกลับ
-* [**api-system-screen**](#screen)
-
-| ตัวแปร | ค่า |
-| ------------- |-------------|
-| **success** | true, false |
-| **result** | &darr;&darr;&darr; |
-<pre>
-[
-  {
-    id:'s1',
-    icon:'dashboard',
-    using:14,
-    isMain:true,
-    name:'ภาพรวมระบบ'
-  },
-  {
-    id:'s2',
-    icon:'user-circle',
-    using:14,
-    isMain:true,
-    name:'ข้อมูลส่วนตัว'
-  },
-  {
-    id:'s3',
-    icon:'shopping-basket',
-    using:2,
-    isMain:true,
-    name:'ตะกร้าสินค้า'
-  },
-  ...
-]
-</pre>
 
 ***
 
@@ -509,84 +367,6 @@ socket.emit('api', {
 | ตัวแปร | ค่า |
 | ------------- |-------------|
 | **screen** | รหัสเมนูที่ทำการลบ |
-
-***
-
-**memberScreen**
-=====
-ข้อมูลสิทธิ์การเข้าใช้งานหน้าจอต่างๆ
-
-**Required Field** : [token](./API-%3A-Member/#user-content-token)
-
-_ตัวอย่าง_
-```javascript
-socket.emit('api', {
-	module: 'system'
-	, action: 'memberScreen'
-	, token: 'ABC123'
-});
-```
-
-### ค่าที่ส่งกลับ
-* [**api-system-memberScreen**](#memberscreen)
-
-| ตัวแปร | ค่า |
-| ------------- |-------------|
-| **success** | true, false |
-| **result** | &darr;&darr;&darr; |
-<pre>
-{
-  "dashboard":{
-    "parent":"",
-    "group":"screenGroup1",
-    "guest":{ "insert":false, "update":false, "delete":false },
-    "member":{ "insert":true, "update":true, "delete":true },
-    ...
-  },
-  "product":{
-    "parent":"",
-    "group":"screenGroup1",
-    "guest":{ "insert":false, "update":false, "delete":false },
-    "member":{ "insert":false, "update":false, "delete":false },
-  },
-  "manage":{
-    "parent":"",
-    "group":"screenGroup2",
-    "dev":{ "insert":false, "update":false, "delete":false },
-    ...
-  },
-  "manage-member":{
-    "parent":"manage",
-    "group":"screenGroup2",
-    "dev":{ "insert":false, "update":false, "delete":false },
-    ...
-  },
-  "manage-screen":{
-    "parent":"manage",
-    "group":"screenGroup2",
-    "dev":{ "insert":true, "update":true, "delete":true },
-    ...
-  },
-  ...
-}
-</pre>
-
-| ตัวแปร | ค่า |
-| ------------- |-------------|
-| **memberType** | &darr;&darr;&darr; |
-<pre>
-[
-  {
-    "id":"member",
-    "name":"สมาชิกทั่วไป"
-  },
-  {
-    "id":"guest",
-    "name":"ผู้เยี่ยมชม"
-  },
-  ...
-]
-</pre>
 
 ***
 
