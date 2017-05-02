@@ -7,7 +7,6 @@ Action
   * [**i18nMessage**](#i18nmessage) : แปลข้อความในภาษาที่ใช้ในระบบ
   * [**screenGroupUpdate**](#screengroupupdate) : เพิ่มหรือแก้ไขข้อมูลกลุ่มของเมนูหลักในระบบ
   * [**screenGroupDelete**](#screengroupdelete) : ลบข้อมูลกลุ่มของเมนูหลักในระบบ
-  * [**screen**](#screen) : ข้อมูลเมนูย่อยในระบบ
   * [**screenUpdate**](#screenupdate) : เพิ่มหรือแก้ไขข้อมูลเมนูย่อยในระบบ
   * [**screenDelete**](#screendelete) : ลบข้อมูลเมนูย่อยในระบบ
   * [**memberScreenUpdate**](#memberscreenupdate) : เพิ่มหรือแก้ไขข้อมูลสิทธิ์การเข้าใช้งานหน้าจอต่างๆ
