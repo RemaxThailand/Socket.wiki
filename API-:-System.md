@@ -268,6 +268,7 @@ socket.emit('api', {
     "system1":[
       {
         "id":"screenGroup1",
+        "key":"screen-main",
         "name":"เมนูหลัก",
         "index":0
       },
