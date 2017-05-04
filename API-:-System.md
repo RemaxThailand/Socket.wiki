@@ -218,6 +218,7 @@ socket.emit('api', {
 	, action: 'systemScreen'
 	, token: 'ABC123'
 });
+```
 
 ### ค่าที่ส่งกลับ
 * [**api-system-systemScreen**](#systemscreen)
