@@ -280,9 +280,8 @@ socket.emit('api', {
     ]
   },
   "screen":{
-    "system1":[
-      {
-        "id":"screen1",
+    "system1":{
+      "screen1":{
         "name":"ชื่อหน้าจอ 1",
         "link":"#",
         "icon":"remax"
@@ -292,7 +291,7 @@ socket.emit('api', {
 	...
       },
       ...
-    ]
+    }
   },
   "screenMapping":{
     "company1":{
