@@ -220,11 +220,12 @@ socket.emit('api', {
 });
 
 ### ค่าที่ส่งกลับ
-* [**api-system-reload**](#reload)
+* [**api-system-systemScreen**](#systemscreen)
 
 | ตัวแปร | ค่า |
 | ------------- |-------------|
 | **success** | true, false |
+| **result** | &darr;&darr;&darr; |
 <pre>
 {
   "company":{
