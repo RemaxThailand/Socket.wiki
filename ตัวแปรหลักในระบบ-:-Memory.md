@@ -6,6 +6,9 @@
   * [company](#company) : ข้อมูลบริษัท
   * [i18n](#i18n) : ภาษาที่ใช้ในระบบ
   * [member](#member) : ข้อมูลผู้ใช้งานในระบบ
+  * [memberType](#membertype) : ประเภทสมาชิกในระบบ
+  * [screenGroup](#screengroup) : กลุ่มของหน้าจอในระบบ
+  * [screen](#screen) : หน้าจอในระบบ
   * [screenMapping](#screenmapping) : สิทธิ์การใช้งานเมนูต่างๆ แยกตามประเภทผู้ใช้งานในระบบ
 
 **system**
@@ -207,6 +210,48 @@ _ตัวอย่างข้อมูล_
 File ที่เกี่ยวข้อง
 ---
 * [objects/initial.js](../blob/master/objects/initial.js) (exports.loadMemberData)
+
+***
+
+**memberType**
+=====
+ประเภทสมาชิกในระบบ
+
+_ตัวอย่างข้อมูล_
+<pre>
+</pre>
+
+File ที่เกี่ยวข้อง
+---
+* [objects/initial.js](../blob/master/objects/initial.js) (exports.loadScreenMappingData)
+
+***
+
+**screenGroup**
+=====
+กลุ่มของหน้าจอในระบบ
+
+_ตัวอย่างข้อมูล_
+<pre>
+</pre>
+
+File ที่เกี่ยวข้อง
+---
+* [objects/initial.js](../blob/master/objects/initial.js) (exports.loadScreenMappingData)
+
+***
+
+**screen**
+=====
+หน้าจอในระบบ
+
+_ตัวอย่างข้อมูล_
+<pre>
+</pre>
+
+File ที่เกี่ยวข้อง
+---
+* [objects/initial.js](../blob/master/objects/initial.js) (exports.loadScreenMappingData)
 
 ***
 
