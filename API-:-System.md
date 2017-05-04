@@ -241,6 +241,14 @@ socket.emit('api', {
     },
     ...
   },
+  "system":{
+    "company1":[
+      {
+        "id":"system1",
+        "name":"Remax Website"
+      }
+    ]
+  },
   "role":{
     "company1":[
       {
