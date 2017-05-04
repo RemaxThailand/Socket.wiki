@@ -232,8 +232,6 @@ _ตัวอย่างข้อมูล_
               "update":true,
               "delete":true,
               "index":0,
-              "link":'/link',
-              "icon":'checked',
               "child":{
               }
             },
@@ -242,8 +240,6 @@ _ตัวอย่างข้อมูล_
               "update":false,
               "delete":false,
               "index":5,
-              "link":'/link',
-              "icon":'checked',
               "child":{
                 "screen1":{
                   "insert":true,
