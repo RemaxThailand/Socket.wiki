@@ -5,6 +5,7 @@ Action
   * [**i18nUpdate**](#i18nupdate) : แปลภาษาจาก Google Translate (เก็บข้อมูลลงในระบบ)
   * [**i18nData**](#i18ndata) : ข้อมูลภาษาที่ใช้ในระบบทั้งหมด
   * [**i18nMessage**](#i18nmessage) : แปลข้อความในภาษาที่ใช้ในระบบ
+  * [**systemScreen**](#systemscreen) : ข้อมูลสิทธิ์การเข้าใช้งานหน้าจอต่างๆ ในระบบ
   * [**screenGroupUpdate**](#screengroupupdate) : เพิ่มหรือแก้ไขข้อมูลกลุ่มของเมนูหลักในระบบ
   * [**screenGroupDelete**](#screengroupdelete) : ลบข้อมูลกลุ่มของเมนูหลักในระบบ
   * [**screenUpdate**](#screenupdate) : เพิ่มหรือแก้ไขข้อมูลเมนูย่อยในระบบ
@@ -201,6 +202,109 @@ socket.emit('api', {
 }
 </pre>
 
+***
+***systemScreen***
+=====
+ข้อมูลสิทธิ์การเข้าใช้งานหน้าจอต่างๆ ในระบบ
+
+| Required Field | รายละเอียด |
+| ------------- |-------------|
+| [**token**](./API-%3A-Member/#user-content-token) | [Token](./API-%3A-Member/#user-content-token) ที่ได้จากการ [Login](./API-%3A-Member/#login) |
+
+_ตัวอย่าง_
+```javascript
+socket.emit('api', {
+	module: 'system'
+	, action: 'systemScreen'
+	, token: 'ABC123'
+});
+
+### ค่าที่ส่งกลับ
+* [**api-system-reload**](#reload)
+
+| ตัวแปร | ค่า |
+| ------------- |-------------|
+| **success** | true, false |
+<pre>
+{
+  "company":{
+    "company1":{
+      "name":"Remax (Thailand)",
+      "website":"https://www.remaxthailand.co.th",
+      ...
+    },
+    "company2":{
+      ...
+    },
+    ...
+  },
+  "role":{
+    "company1":[
+      {
+        "role":"role1",
+        "name":"ผู้เยี่ยมชม",
+        "index":0,
+        "active":true
+      },
+      {
+        "role":"role2",
+	...
+      },
+      ...
+    ]
+  },
+  "screenGroup":{
+    "system1":[
+      {
+        "id":"screenGroup1",
+        "name":"เมนูหลัก",
+        "index":0
+      },
+      {
+        "id":"group2",
+	...
+      },
+      ...
+    ]
+  },
+  "screen":{
+    "system1":[
+      {
+        "id":"screen1",
+        "name":"ชื่อหน้าจอ 1",
+        "link":"#",
+        "icon":"remax"
+      },
+      {
+        "id":"screen2",
+	...
+      },
+      ...
+    ]
+  },
+  "screenMapping":{
+    "company1":{
+      "role1":{
+        "system1":{
+          "screenGroup1":{
+            "child":{
+              "screen1":{
+                "insert":true,
+                "update":true,
+                "delete":true,
+                "index":0,
+                "child":{
+                }
+              },
+	      ...
+            }
+          }
+        }
+      }
+    }
+  }
+}
+</pre>
 ***
 
 **screenGroupUpdate**
